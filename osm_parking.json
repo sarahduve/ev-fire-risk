@@ -1,5 +1,5 @@
 {
-  "total": 5167,
+  "total": 5191,
   "elements": [
     {
       "osm_id": 1279266632,
@@ -14,13 +14,6 @@
       "name": "Icon Parking",
       "lat": 40.7468925,
       "lon": -73.97277
-    },
-    {
-      "osm_id": 1655111586,
-      "parking_type": "surface",
-      "name": "Boat Launch Lot",
-      "lat": 40.6972182,
-      "lon": -74.0644223
     },
     {
       "osm_id": 1706051592,
@@ -581,6 +574,13 @@
       "name": "",
       "lat": 40.7119174,
       "lon": -74.0094303
+    },
+    {
+      "osm_id": 5931675304,
+      "parking_type": "surface",
+      "name": "Court Parking",
+      "lat": 40.7042194,
+      "lon": -73.8092763
     },
     {
       "osm_id": 6001381447,
@@ -1617,6 +1617,13 @@
       "name": "",
       "lat": 40.7179315,
       "lon": -74.0108202
+    },
+    {
+      "osm_id": 14341913521,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7026761,
+      "lon": -73.8085661
     },
     {
       "osm_id": 5889489,
@@ -3927,6 +3934,13 @@
       "name": "",
       "lat": 40.6739052,
       "lon": -73.9612116
+    },
+    {
+      "osm_id": 250547286,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7239898,
+      "lon": -73.8547175
     },
     {
       "osm_id": 251110316,
@@ -6314,13 +6328,6 @@
       "name": "",
       "lat": 40.7236685,
       "lon": -73.9865973
-    },
-    {
-      "osm_id": 323014156,
-      "parking_type": "surface",
-      "name": "",
-      "lat": 40.727976,
-      "lon": -74.0084588
     },
     {
       "osm_id": 323057184,
@@ -8990,6 +8997,13 @@
       "lon": -74.0723192
     },
     {
+      "osm_id": 456760176,
+      "parking_type": "surface",
+      "name": "Shopper's Parking",
+      "lat": 40.7921228,
+      "lon": -74.0144375
+    },
+    {
       "osm_id": 456813131,
       "parking_type": "surface",
       "name": "",
@@ -10010,6 +10024,13 @@
       "name": "",
       "lat": 40.5806652,
       "lon": -73.9556631
+    },
+    {
+      "osm_id": 517744023,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7275645,
+      "lon": -73.9495352
     },
     {
       "osm_id": 519408473,
@@ -11809,6 +11830,13 @@
       "name": "",
       "lat": 40.7746126,
       "lon": -74.0260872
+    },
+    {
+      "osm_id": 593850140,
+      "parking_type": "surface",
+      "name": "Sloan Street Parking",
+      "lat": 40.7455548,
+      "lon": -74.2597092
     },
     {
       "osm_id": 596228251,
@@ -16630,8 +16658,8 @@
       "osm_id": 807577824,
       "parking_type": "surface",
       "name": "",
-      "lat": 40.5891845,
-      "lon": -73.7374061
+      "lat": 40.5891462,
+      "lon": -73.7374095
     },
     {
       "osm_id": 807664162,
@@ -17010,6 +17038,13 @@
       "name": "",
       "lat": 40.7026572,
       "lon": -73.9448851
+    },
+    {
+      "osm_id": 827159409,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7145737,
+      "lon": -73.9204536
     },
     {
       "osm_id": 827167320,
@@ -19539,6 +19574,13 @@
       "lon": -73.9363421
     },
     {
+      "osm_id": 966037956,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.6976233,
+      "lon": -73.9262594
+    },
+    {
       "osm_id": 966199936,
       "parking_type": "surface",
       "name": "",
@@ -21317,6 +21359,20 @@
       "lon": -73.9288691
     },
     {
+      "osm_id": 1051371081,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.6883449,
+      "lon": -73.9481043
+    },
+    {
+      "osm_id": 1051371082,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.689772,
+      "lon": -73.9416337
+    },
+    {
       "osm_id": 1051682159,
       "parking_type": "surface",
       "name": "",
@@ -21721,6 +21777,13 @@
       "name": "",
       "lat": 40.6567807,
       "lon": -73.9486282
+    },
+    {
+      "osm_id": 1065966698,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.6957823,
+      "lon": -73.9270317
     },
     {
       "osm_id": 1065967673,
@@ -24369,6 +24432,13 @@
       "lon": -73.9862963
     },
     {
+      "osm_id": 1160703490,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.6957045,
+      "lon": -73.9283952
+    },
+    {
       "osm_id": 1161559457,
       "parking_type": "surface",
       "name": "Lot 151",
@@ -24549,6 +24619,13 @@
       "name": "",
       "lat": 40.5926035,
       "lon": -74.2379175
+    },
+    {
+      "osm_id": 1169656498,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.6882679,
+      "lon": -73.9490928
     },
     {
       "osm_id": 1170418832,
@@ -25720,6 +25797,13 @@
       "lon": -73.7253721
     },
     {
+      "osm_id": 1225563340,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7187033,
+      "lon": -73.72292
+    },
+    {
       "osm_id": 1225738502,
       "parking_type": "surface",
       "name": "",
@@ -25898,8 +25982,8 @@
       "osm_id": 1229835985,
       "parking_type": "multi-storey",
       "name": "",
-      "lat": 40.7306339,
-      "lon": -74.2198774
+      "lat": 40.730635,
+      "lon": -74.2198723
     },
     {
       "osm_id": 1229982079,
@@ -31497,7 +31581,7 @@
     {
       "osm_id": 1391249520,
       "parking_type": "surface",
-      "name": "",
+      "name": "Boat Launch Lot",
       "lat": 40.6972329,
       "lon": -74.0644094
     },
@@ -32244,6 +32328,13 @@
       "lon": -74.16216
     },
     {
+      "osm_id": 1427570799,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7702507,
+      "lon": -73.737063
+    },
+    {
       "osm_id": 1427989206,
       "parking_type": "surface",
       "name": "",
@@ -32480,6 +32571,13 @@
       "name": "",
       "lat": 40.7361289,
       "lon": -74.2467962
+    },
+    {
+      "osm_id": 1443500166,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7381986,
+      "lon": -74.2488374
     },
     {
       "osm_id": 1443767178,
@@ -33861,6 +33959,13 @@
       "lon": -74.178572
     },
     {
+      "osm_id": 1563872498,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.8666237,
+      "lon": -73.8245811
+    },
+    {
       "osm_id": 1564207340,
       "parking_type": "surface",
       "name": "",
@@ -33922,6 +34027,62 @@
       "name": "",
       "lat": 40.7017613,
       "lon": -73.9774105
+    },
+    {
+      "osm_id": 1576195011,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7280441,
+      "lon": -74.1657593
+    },
+    {
+      "osm_id": 1579011543,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7285789,
+      "lon": -74.2233151
+    },
+    {
+      "osm_id": 1579011544,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7276712,
+      "lon": -74.2245011
+    },
+    {
+      "osm_id": 1579011545,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7305029,
+      "lon": -74.221954
+    },
+    {
+      "osm_id": 1579011547,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.728847,
+      "lon": -74.2218458
+    },
+    {
+      "osm_id": 1581577276,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7686971,
+      "lon": -73.72192
+    },
+    {
+      "osm_id": 1585023836,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.6721873,
+      "lon": -73.9536166
+    },
+    {
+      "osm_id": 1585593598,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7705166,
+      "lon": -73.7363193
     },
     {
       "osm_id": 2973239,
@@ -36169,6 +36330,13 @@
       "name": "",
       "lat": 40.6616159,
       "lon": -74.1076448
+    },
+    {
+      "osm_id": 22024084,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7295539,
+      "lon": -74.2210383
     }
   ]
 }
