@@ -1,5 +1,5 @@
 {
-  "total": 5191,
+  "total": 5207,
   "elements": [
     {
       "osm_id": 1279266632,
@@ -194,8 +194,8 @@
       "osm_id": 2716092123,
       "parking_type": "underground",
       "name": "Student Union Paid Parking",
-      "lat": 40.7346146,
-      "lon": -73.8164552
+      "lat": 40.7339681,
+      "lon": -73.815858
     },
     {
       "osm_id": 2745482863,
@@ -1479,6 +1479,13 @@
       "lon": -73.9033124
     },
     {
+      "osm_id": 12883509042,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.6984694,
+      "lon": -73.9253125
+    },
+    {
       "osm_id": 12952412017,
       "parking_type": "surface",
       "name": "",
@@ -1626,6 +1633,13 @@
       "lon": -73.8085661
     },
     {
+      "osm_id": 14504456661,
+      "parking_type": "multi-storey",
+      "name": "",
+      "lat": 40.7275655,
+      "lon": -74.0092482
+    },
+    {
       "osm_id": 5889489,
       "parking_type": "surface",
       "name": "JFK Long Term Parking Area A",
@@ -1679,7 +1693,7 @@
       "parking_type": "surface",
       "name": "Eighth Street Parking Lot",
       "lat": 40.7453517,
-      "lon": -74.0264306
+      "lon": -74.0264322
     },
     {
       "osm_id": 27080470,
@@ -2063,8 +2077,8 @@
       "osm_id": 134484068,
       "parking_type": "surface",
       "name": "",
-      "lat": 40.7413633,
-      "lon": -73.9722846
+      "lat": 40.74137,
+      "lon": -73.9722885
     },
     {
       "osm_id": 140961475,
@@ -4111,13 +4125,6 @@
       "lon": -73.9170363
     },
     {
-      "osm_id": 258957576,
-      "parking_type": "surface",
-      "name": "",
-      "lat": 40.7555876,
-      "lon": -73.8488892
-    },
-    {
       "osm_id": 258963147,
       "parking_type": "surface",
       "name": "",
@@ -4879,6 +4886,13 @@
       "name": "Edison Parkfast #136",
       "lat": 40.8666628,
       "lon": -73.9292543
+    },
+    {
+      "osm_id": 275123549,
+      "parking_type": "multi-storey",
+      "name": "Kingsbridge Bus Depot",
+      "lat": 40.8703467,
+      "lon": -73.9132714
     },
     {
       "osm_id": 275300135,
@@ -6981,13 +6995,6 @@
       "lon": -73.9247185
     },
     {
-      "osm_id": 364566686,
-      "parking_type": "surface",
-      "name": "",
-      "lat": 40.7364731,
-      "lon": -73.9741379
-    },
-    {
       "osm_id": 364714994,
       "parking_type": "surface",
       "name": "",
@@ -7053,14 +7060,14 @@
     {
       "osm_id": 369626908,
       "parking_type": "surface",
-      "name": "",
+      "name": "Park-It 74 Hudson St",
       "lat": 40.7184097,
       "lon": -74.0085324
     },
     {
       "osm_id": 369626911,
       "parking_type": "surface",
-      "name": "Park Fast",
+      "name": "LAZ at Edison ParkFast",
       "lat": 40.7180262,
       "lon": -74.007778
     },
@@ -8104,8 +8111,8 @@
       "osm_id": 409726394,
       "parking_type": "surface",
       "name": "",
-      "lat": 40.7413442,
-      "lon": -73.9799069
+      "lat": 40.7413433,
+      "lon": -73.9799074
     },
     {
       "osm_id": 409876383,
@@ -8866,7 +8873,7 @@
     {
       "osm_id": 453273192,
       "parking_type": "surface",
-      "name": "",
+      "name": "Champion Parking",
       "lat": 40.7192164,
       "lon": -74.0025619
     },
@@ -9051,13 +9058,6 @@
       "name": "",
       "lat": 40.6326905,
       "lon": -73.7278284
-    },
-    {
-      "osm_id": 458620735,
-      "parking_type": "multi-storey",
-      "name": "",
-      "lat": 40.6625893,
-      "lon": -73.7166112
     },
     {
       "osm_id": 458751960,
@@ -10222,13 +10222,6 @@
       "lon": -73.9342482
     },
     {
-      "osm_id": 532285012,
-      "parking_type": "surface",
-      "name": "NYU Langone Parking Lot D",
-      "lat": 40.7429624,
-      "lon": -73.9718615
-    },
-    {
       "osm_id": 534178712,
       "parking_type": "surface",
       "name": "",
@@ -10241,6 +10234,13 @@
       "name": "",
       "lat": 40.9107318,
       "lon": -74.0353516
+    },
+    {
+      "osm_id": 536932602,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.8665747,
+      "lon": -74.1523236
     },
     {
       "osm_id": 537225460,
@@ -17187,6 +17187,13 @@
       "lon": -73.7836947
     },
     {
+      "osm_id": 830377210,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7812936,
+      "lon": -73.7753606
+    },
+    {
       "osm_id": 830378757,
       "parking_type": "surface",
       "name": "",
@@ -18356,6 +18363,13 @@
       "lon": -73.8085042
     },
     {
+      "osm_id": 871524355,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7793346,
+      "lon": -73.8050831
+    },
+    {
       "osm_id": 872098772,
       "parking_type": "surface",
       "name": "",
@@ -18814,7 +18828,7 @@
       "osm_id": 894118253,
       "parking_type": "surface",
       "name": "",
-      "lat": 40.7172093,
+      "lat": 40.7171884,
       "lon": -73.9796821
     },
     {
@@ -18851,13 +18865,6 @@
       "name": "",
       "lat": 40.7165698,
       "lon": -73.9797475
-    },
-    {
-      "osm_id": 894118287,
-      "parking_type": "surface",
-      "name": "",
-      "lat": 40.7176189,
-      "lon": -73.9757453
     },
     {
       "osm_id": 894118300,
@@ -20824,7 +20831,7 @@
       "parking_type": "surface",
       "name": "",
       "lat": 40.7558259,
-      "lon": -74.0032838
+      "lon": -74.0033057
     },
     {
       "osm_id": 1021569497,
@@ -21532,13 +21539,6 @@
       "name": "",
       "lat": 40.6755691,
       "lon": -73.8116037
-    },
-    {
-      "osm_id": 1061976990,
-      "parking_type": "surface",
-      "name": "",
-      "lat": 40.7096492,
-      "lon": -73.8206211
     },
     {
       "osm_id": 1062111144,
@@ -24003,6 +24003,13 @@
       "name": "",
       "lat": 40.638346,
       "lon": -73.8953111
+    },
+    {
+      "osm_id": 1139032964,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7021613,
+      "lon": -73.8121676
     },
     {
       "osm_id": 1145472000,
@@ -26997,7 +27004,7 @@
       "osm_id": 1259470425,
       "parking_type": "surface",
       "name": "",
-      "lat": 40.7011612,
+      "lat": 40.701156,
       "lon": -73.9852777
     },
     {
@@ -28628,15 +28635,8 @@
       "osm_id": 1307993446,
       "parking_type": "surface",
       "name": "",
-      "lat": 40.6617665,
-      "lon": -73.7161143
-    },
-    {
-      "osm_id": 1307995063,
-      "parking_type": "surface",
-      "name": "",
-      "lat": 40.6630722,
-      "lon": -73.7170579
+      "lat": 40.6619568,
+      "lon": -73.7162537
     },
     {
       "osm_id": 1308016731,
@@ -31152,6 +31152,13 @@
       "lon": -74.235921
     },
     {
+      "osm_id": 1370852745,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7535444,
+      "lon": -74.1677825
+    },
+    {
       "osm_id": 1371206660,
       "parking_type": "surface",
       "name": "",
@@ -33014,6 +33021,13 @@
       "lon": -74.1315114
     },
     {
+      "osm_id": 1465150779,
+      "parking_type": "multi-storey",
+      "name": "The Orchard LIC",
+      "lat": 40.7474187,
+      "lon": -73.9389027
+    },
+    {
       "osm_id": 1465622096,
       "parking_type": "surface",
       "name": "",
@@ -33987,13 +34001,6 @@
       "lon": -73.7247282
     },
     {
-      "osm_id": 1566536014,
-      "parking_type": "surface",
-      "name": "",
-      "lat": 40.7184082,
-      "lon": -74.0085224
-    },
-    {
       "osm_id": 1571188176,
       "parking_type": "surface",
       "name": "",
@@ -34083,6 +34090,118 @@
       "name": "",
       "lat": 40.7705166,
       "lon": -73.7363193
+    },
+    {
+      "osm_id": 1589907835,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7591489,
+      "lon": -73.8278991
+    },
+    {
+      "osm_id": 1590252704,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.6962379,
+      "lon": -73.8188609
+    },
+    {
+      "osm_id": 1590812315,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7221867,
+      "lon": -74.1707574
+    },
+    {
+      "osm_id": 1593519516,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7310434,
+      "lon": -74.1522613
+    },
+    {
+      "osm_id": 1594327668,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7615725,
+      "lon": -73.8290218
+    },
+    {
+      "osm_id": 1595820106,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7302507,
+      "lon": -74.0095558
+    },
+    {
+      "osm_id": 1595870833,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7647414,
+      "lon": -73.9947705
+    },
+    {
+      "osm_id": 1596794894,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7127538,
+      "lon": -73.9842604
+    },
+    {
+      "osm_id": 1596794895,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7134283,
+      "lon": -73.9844883
+    },
+    {
+      "osm_id": 1596794896,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7137003,
+      "lon": -73.9844812
+    },
+    {
+      "osm_id": 1596794897,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7135981,
+      "lon": -73.9842
+    },
+    {
+      "osm_id": 1597067852,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7121777,
+      "lon": -74.0029114
+    },
+    {
+      "osm_id": 1597067855,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.7119524,
+      "lon": -74.0029904
+    },
+    {
+      "osm_id": 1597147807,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.8612943,
+      "lon": -73.9204464
+    },
+    {
+      "osm_id": 1597380521,
+      "parking_type": "multi-storey",
+      "name": "Ground Transportation Center",
+      "lat": 40.6450509,
+      "lon": -73.7851406
+    },
+    {
+      "osm_id": 1597859625,
+      "parking_type": "surface",
+      "name": "",
+      "lat": 40.8185127,
+      "lon": -73.9280043
     },
     {
       "osm_id": 2973239,
@@ -34216,13 +34335,6 @@
       "name": "",
       "lat": 40.6935515,
       "lon": -74.1793853
-    },
-    {
-      "osm_id": 6547267,
-      "parking_type": "surface",
-      "name": "Blue Parking",
-      "lat": 40.6448927,
-      "lon": -73.7838203
     },
     {
       "osm_id": 6588803,
@@ -36194,7 +36306,7 @@
     {
       "osm_id": 19331649,
       "parking_type": "surface",
-      "name": "Fordham Parking",
+      "name": "Fountain Circle Parking",
       "lat": 40.8538325,
       "lon": -73.877729
     },

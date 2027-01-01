@@ -1,39 +1,39 @@
 {
   "metadata": {
-    "pips_total_unique_bbls": 5369,
-    "ours_total": 6312,
-    "matched": 2791,
-    "pips_only_count": 2578,
-    "ours_only_count": 3521
+    "pips_total_unique_bbls": 5366,
+    "ours_total": 6317,
+    "matched": 2794,
+    "pips_only_count": 2572,
+    "ours_only_count": 3523
   },
   "status_distribution_in_pips_only": {
-    "UNSAFE": 102,
-    "SREM": 407,
-    "NO_REPORT_FILED": 1463,
-    "SAFE": 574,
-    "STATUS_PENDING": 32
+    "UNSAFE": 104,
+    "SREM": 417,
+    "NO_REPORT_FILED": 1449,
+    "SAFE": 590,
+    "STATUS_PENDING": 12
   },
   "dof_class_distribution_in_pips_only": {
-    "ELEVATOR APT": 922,
-    "CONDOMINIUMS": 316,
-    "ELEVATOR APTS:CO-OP(OTHER THAN CONDOS)": 201,
-    "CONDOMINIUMS:SPECIAL CONDO BILLING LOT": 167,
-    "ELEVATOR APTS:SEMI-FIREPROOF(W/O STORES)": 120,
-    "ELEVATOR APTS:SEMI-FIREPROOF(W STORES)": 69,
+    "ELEVATOR APT": 923,
+    "CONDOMINIUMS": 319,
+    "ELEVATOR APTS:CO-OP(OTHER THAN CONDOS)": 200,
+    "CONDOMINIUMS:SPECIAL CONDO BILLING LOT": 166,
+    "ELEVATOR APTS:SEMI-FIREPROOF(W/O STORES)": 121,
+    "ELEVATOR APTS:SEMI-FIREPROOF(W STORES)": 68,
     "ELEVATOR APTS:FIREPROOF(W STORES)": 58,
     "UP APARTMENT": 54,
-    "GARAGES & GAS STATIONS:GARAGE TWO OR MORE STORIES": 40,
     "ELEVATOR APTS:FIREPROOF(STD CONSTRUCT W/O STORES)": 39,
+    "GARAGES & GAS STATIONS:GARAGE TWO OR MORE STORIES": 39,
     "WAREHOUSES:FIREPROOF": 36,
-    "WAREHOUSE": 34,
-    "OFFICE BUILDINGS": 25,
+    "WAREHOUSE": 32,
+    "OFFICE BUILDINGS": 26,
     "GARAGES & GAS STATIONS:MISCELLANEOUS": 25,
-    "WALK-UP APTS:3 FAMILIES": 18,
-    "STORE BUILDING": 17,
-    "STORES WITH APARTMENTS ABOVE": 13,
+    "WALK-UP APTS:3 FAMILIES": 17,
+    "STORE BUILDING": 16,
     "HOTELS": 13,
     "STORE BUILDING: TWO STORY OR STORE/OFFICE": 13,
-    "GARAGE/GAS STAT'N": 13
+    "GARAGE/GAS STAT'N": 13,
+    "OFFICE BUILDINGS:TOWER TYPE OFFICE BUILDING": 12
   },
   "pips_only_bbls": [
     {
@@ -677,6 +677,14 @@
       "structure_id": "M0000123"
     },
     {
+      "bbl": "1006900012",
+      "address": "555 WEST   18 STREET, Manhattan",
+      "borough": "Manhattan",
+      "filing_status": "NO_REPORT_FILED",
+      "dof_class": "OFFICE BUILDINGS",
+      "structure_id": "M0007072"
+    },
+    {
       "bbl": "1006917502",
       "address": "505 West 19th St, Manhattan",
       "borough": "Manhattan",
@@ -707,14 +715,6 @@
       "filing_status": "SREM",
       "dof_class": "WAREHOUSES:SELF-STORAGE",
       "structure_id": "M0000001"
-    },
-    {
-      "bbl": "1006960054",
-      "address": "534 WEST 25 STREET, Manhattan",
-      "borough": "Manhattan",
-      "filing_status": "NO_REPORT_FILED",
-      "dof_class": "STORES WITH APARTMENTS ABOVE",
-      "structure_id": "M0002197"
     },
     {
       "bbl": "1006997503",
@@ -872,7 +872,7 @@
       "bbl": "1007947502",
       "address": "165 WEST   18 STREET, Manhattan",
       "borough": "Manhattan",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "SREM",
       "dof_class": "CONDOMINIUMS",
       "structure_id": "M0007061"
     },
@@ -1880,7 +1880,7 @@
       "bbl": "1013870001",
       "address": "910 5 AVENUE, Manhattan",
       "borough": "Manhattan",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "SAFE",
       "dof_class": "ELEVATOR APTS:CO-OP(OTHER THAN CONDOS)",
       "structure_id": "M0003458"
     },
@@ -2176,7 +2176,7 @@
       "bbl": "1014670001",
       "address": "399 EAST   72 STREET, Manhattan",
       "borough": "Manhattan",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "NO_REPORT_FILED",
       "dof_class": "ELEVATOR APTS:CO-OP(OTHER THAN CONDOS)",
       "structure_id": "M0002606"
     },
@@ -2224,7 +2224,7 @@
       "bbl": "1014850015",
       "address": "530 EAST   74 STREET, Manhattan",
       "borough": "Manhattan",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "STATUS_PENDING",
       "dof_class": "HOSPITALS &AMP; HEALT",
       "structure_id": "M0006347"
     },
@@ -2296,7 +2296,7 @@
       "bbl": "1014990025",
       "address": "51 EAST 87 STREET, Manhattan",
       "borough": "Manhattan",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "STATUS_PENDING",
       "dof_class": "ELEVATOR APTS:CO-OP(OTHER THAN CONDOS)",
       "structure_id": "M0002649"
     },
@@ -2584,7 +2584,7 @@
       "bbl": "1016450050",
       "address": "152 EAST  118 STREET, Manhattan",
       "borough": "Manhattan",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "SREM",
       "dof_class": "ELEVATOR APT",
       "structure_id": "M0005648"
     },
@@ -2998,11 +2998,11 @@
     },
     {
       "bbl": "1020360029",
-      "address": "2600 ADAM CLAYTON POWELL JR BOULEVARD, Manhattan",
+      "address": "2600 ADAM CLAYTON POWELL BOULEVARD, Manhattan",
       "borough": "Manhattan",
-      "filing_status": "NO_REPORT_FILED",
-      "dof_class": "ELEVATOR APT",
-      "structure_id": "M0006448"
+      "filing_status": "SAFE",
+      "dof_class": "ELEVATOR APTS:SEMI-FIREPROOF(W/O STORES)",
+      "structure_id": "M0002752"
     },
     {
       "bbl": "1020387501",
@@ -3397,14 +3397,6 @@
       "structure_id": "X0005731"
     },
     {
-      "bbl": "2024080001",
-      "address": "890 COURTLANDT AVENUE, Bronx",
-      "borough": "Bronx",
-      "filing_status": "NO_REPORT_FILED",
-      "dof_class": "ELEVATOR APTS:SEMI-FIREPROOF(W STORES)",
-      "structure_id": "X0003812"
-    },
-    {
       "bbl": "2024180033",
       "address": "303 EAST  158 STREET, Bronx",
       "borough": "Bronx",
@@ -3720,7 +3712,7 @@
       "bbl": "2028140055",
       "address": "1988 ANTHONY AVENUE, Bronx",
       "borough": "Bronx",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "SAFE",
       "dof_class": "ELEVATOR APT",
       "structure_id": "X0006013"
     },
@@ -3896,7 +3888,7 @@
       "bbl": "2030137501",
       "address": "1508 BOONE AVENUE, Bronx",
       "borough": "Bronx",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "SAFE",
       "dof_class": "CONDOMINIUMS:SPECIAL CONDO BILLING LOT",
       "structure_id": "X0003843"
     },
@@ -4656,7 +4648,7 @@
       "bbl": "2048530011",
       "address": "873 EAST  228 STREET, Bronx",
       "borough": "Bronx",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "SAFE",
       "dof_class": "UP APARTMENT",
       "structure_id": "X0007025"
     },
@@ -4707,14 +4699,6 @@
       "filing_status": "NO_REPORT_FILED",
       "dof_class": "OFFICE BUILDINGS:FIREPROOF UP TO 9 STORIES OFFICE",
       "structure_id": "X0002224"
-    },
-    {
-      "bbl": "2051350051",
-      "address": "99 EINSTEIN LOOP, Bronx",
-      "borough": "Bronx",
-      "filing_status": "NO_REPORT_FILED",
-      "dof_class": "ELEVATOR APTS:CO-OP(OTHER THAN CONDOS)",
-      "structure_id": "X0000406"
     },
     {
       "bbl": "2051410001",
@@ -5083,6 +5067,14 @@
       "filing_status": "NO_REPORT_FILED",
       "dof_class": "ELEVATOR APT",
       "structure_id": "X0006055"
+    },
+    {
+      "bbl": "2057897502",
+      "address": "3205 ARLINGTON AVENUE, Bronx",
+      "borough": "Bronx",
+      "filing_status": "NO_REPORT_FILED",
+      "dof_class": "CONDOMINIUMS",
+      "structure_id": "X0007076"
     },
     {
       "bbl": "2057910388",
@@ -5464,7 +5456,7 @@
       "bbl": "3001090001",
       "address": "200 GOLD STREET, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "STATUS_PENDING",
       "dof_class": "ELEVATOR APT",
       "structure_id": "B0006140"
     },
@@ -5821,14 +5813,6 @@
       "structure_id": "B0005461"
     },
     {
-      "bbl": "3004880001",
-      "address": "231 BAY STREET, Brooklyn",
-      "borough": "Brooklyn",
-      "filing_status": "NO_REPORT_FILED",
-      "dof_class": "FACTORY/INDUSTRIAL BLDGS:LIGHT MANUFACTURING",
-      "structure_id": "B0003885"
-    },
-    {
       "bbl": "3005020025",
       "address": "160 VAN BRUNT STREET, Brooklyn",
       "borough": "Brooklyn",
@@ -5968,7 +5952,7 @@
       "bbl": "3008957503",
       "address": "11 TERRACE PLACE, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "NO_REPORT_FILED",
       "dof_class": "CONDOMINIUMS",
       "structure_id": "B0005623"
     },
@@ -5976,7 +5960,7 @@
       "bbl": "3008977503",
       "address": "282 21 STREET, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "NO_REPORT_FILED",
       "dof_class": "CONDOMINIUMS",
       "structure_id": "B0006421"
     },
@@ -6021,6 +6005,14 @@
       "structure_id": "B0006019"
     },
     {
+      "bbl": "3009397502",
+      "address": "145 PARK PLACE, Brooklyn",
+      "borough": "Brooklyn",
+      "filing_status": "NO_REPORT_FILED",
+      "dof_class": "CONDOMINIUMS",
+      "structure_id": "B0007074"
+    },
+    {
       "bbl": "3009427503",
       "address": "133 STERLING PLACE, Brooklyn",
       "borough": "Brooklyn",
@@ -6051,14 +6043,6 @@
       "filing_status": "SREM",
       "dof_class": "WAREHOUSE",
       "structure_id": "B0006845"
-    },
-    {
-      "bbl": "3009790018",
-      "address": "163 6 STREET, Brooklyn",
-      "borough": "Brooklyn",
-      "filing_status": "NO_REPORT_FILED",
-      "dof_class": "WAREHOUSE",
-      "structure_id": "B0006857"
     },
     {
       "bbl": "3009870001",
@@ -6288,7 +6272,7 @@
       "bbl": "3011427501",
       "address": "1040 DEAN STREET, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "NO_REPORT_FILED",
       "dof_class": "CONDOMINIUMS",
       "structure_id": "B0006647"
     },
@@ -6403,6 +6387,14 @@
       "filing_status": "NO_REPORT_FILED",
       "dof_class": "WAREHOUSE",
       "structure_id": "B0006612"
+    },
+    {
+      "bbl": "3012407501",
+      "address": "762 PARK PLACE, Brooklyn",
+      "borough": "Brooklyn",
+      "filing_status": "NO_REPORT_FILED",
+      "dof_class": "CONDOMINIUMS",
+      "structure_id": "B0007065"
     },
     {
       "bbl": "3012607501",
@@ -6592,7 +6584,7 @@
       "bbl": "3015160042",
       "address": "52 ROCKAWAY AVENUE, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "SAFE",
       "dof_class": "STORE BUILDING: ONE STORY",
       "structure_id": "B0000799"
     },
@@ -6648,7 +6640,7 @@
       "bbl": "3015930023",
       "address": "874 WILLOUGHBY AVENUE, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "STATUS_PENDING",
       "dof_class": "ELEVATOR APTS:SEMI-FIREPROOF(W STORES)",
       "structure_id": "B0002400"
     },
@@ -6736,7 +6728,7 @@
       "bbl": "3017370021",
       "address": "116 NOSTRAND AVENUE, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "SREM",
       "dof_class": "STORE BUILDING: TWO STORY OR STORE/OFFICE",
       "structure_id": "B0002288"
     },
@@ -6808,7 +6800,7 @@
       "bbl": "3017820027",
       "address": "880 DEKALB AVENUE, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "SAFE",
       "dof_class": "ELEVATOR APT",
       "structure_id": "B0005796"
     },
@@ -7112,7 +7104,7 @@
       "bbl": "3019700013",
       "address": "80 LEXINGTON AVENUE, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "NO_REPORT_FILED",
       "dof_class": "ELEVATOR APT",
       "structure_id": "B0006648"
     },
@@ -7421,14 +7413,6 @@
       "structure_id": "B0003205"
     },
     {
-      "bbl": "3022997501",
-      "address": "214 NORTH   11 STREET, Brooklyn",
-      "borough": "Brooklyn",
-      "filing_status": "SREM",
-      "dof_class": "CONDOMINIUMS",
-      "structure_id": "B0005781"
-    },
-    {
       "bbl": "3023040001",
       "address": "79 BERRY STREET, Brooklyn",
       "borough": "Brooklyn",
@@ -7443,14 +7427,6 @@
       "filing_status": "SREM",
       "dof_class": "ELEVATOR APTS:SEMI-FIREPROOF(W/O STORES)",
       "structure_id": "B0000817"
-    },
-    {
-      "bbl": "3023097501",
-      "address": "47 NORTH 8 STREET, Brooklyn",
-      "borough": "Brooklyn",
-      "filing_status": "SAFE",
-      "dof_class": "CONDOMINIUMS:SPECIAL CONDO BILLING LOT",
-      "structure_id": "B0000625"
     },
     {
       "bbl": "3023097502",
@@ -7536,7 +7512,7 @@
       "bbl": "3023280015",
       "address": "180 NORTH 7 STREET, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "NO_REPORT_FILED",
       "dof_class": "ELEVATOR APTS:CONVERTED",
       "structure_id": "B0000720"
     },
@@ -7560,7 +7536,7 @@
       "bbl": "3023340028",
       "address": "146 BERRY STREET, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "NO_REPORT_FILED",
       "dof_class": "WAREHOUSES:FIREPROOF",
       "structure_id": "B0003147"
     },
@@ -7603,14 +7579,6 @@
       "filing_status": "SAFE",
       "dof_class": "CONDOMINIUMS:SPECIAL CONDO BILLING LOT",
       "structure_id": "B0000046"
-    },
-    {
-      "bbl": "3023530028",
-      "address": "277 METROPOLITAN AVENUE, Brooklyn",
-      "borough": "Brooklyn",
-      "filing_status": "NO_REPORT_FILED",
-      "dof_class": "GARAGES & GAS STATIONS:GARAGE TWO OR MORE STORIES",
-      "structure_id": "B0004246"
     },
     {
       "bbl": "3023570001",
@@ -8088,7 +8056,7 @@
       "bbl": "3028320015",
       "address": "17 MONITOR STREET, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "STATUS_PENDING",
       "dof_class": "EDUCATIONAL STRUC",
       "structure_id": "B0006136"
     },
@@ -8147,14 +8115,6 @@
       "filing_status": "NO_REPORT_FILED",
       "dof_class": "WAREHOUSES:FIREPROOF",
       "structure_id": "B0003212"
-    },
-    {
-      "bbl": "3029890022",
-      "address": "75 SCOTT AVENUE, Brooklyn",
-      "borough": "Brooklyn",
-      "filing_status": "NO_REPORT_FILED",
-      "dof_class": "FACTORY/INDUSTRIAL BLDGS:SEMI-FIREPROOF",
-      "structure_id": "B0002850"
     },
     {
       "bbl": "3029990014",
@@ -8253,6 +8213,14 @@
       "structure_id": "B0006619"
     },
     {
+      "bbl": "3030520019",
+      "address": "150 MESEROLE STREET, Brooklyn",
+      "borough": "Brooklyn",
+      "filing_status": "NO_REPORT_FILED",
+      "dof_class": "ELEVATOR APT",
+      "structure_id": "B0007070"
+    },
+    {
       "bbl": "3030540037",
       "address": "184 HUMBOLDT STREET, Brooklyn",
       "borough": "Brooklyn",
@@ -8344,7 +8312,7 @@
       "bbl": "3031837501",
       "address": "651 BUSHWICK AVENUE, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "SAFE",
       "dof_class": "CONDOMINIUMS",
       "structure_id": "B0004947"
     },
@@ -8376,7 +8344,7 @@
       "bbl": "3032040030",
       "address": "690 BUSHWICK AVENUE, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "NO_REPORT_FILED",
       "dof_class": "WALK-UP APTS:OVER 6 FAMILIES(W/O STORES)",
       "structure_id": "B0000863"
     },
@@ -8392,7 +8360,7 @@
       "bbl": "3032090008",
       "address": "129 WILSON AVENUE, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "STATUS_PENDING",
       "dof_class": "RESIDENCE-MULTI USE:PRIMARY 4 FAMILY W STORE/OFFICE",
       "structure_id": "B0002364"
     },
@@ -8432,7 +8400,7 @@
       "bbl": "3032290033",
       "address": "24 LAWTON STREET, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "SREM",
       "dof_class": "ELEVATOR APT",
       "structure_id": "B0005890"
     },
@@ -8464,7 +8432,7 @@
       "bbl": "3032800052",
       "address": "377 HARMAN STREET, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "SAFE",
       "dof_class": "ELEVATOR APT",
       "structure_id": "B0006626"
     },
@@ -8523,14 +8491,6 @@
       "filing_status": "SAFE",
       "dof_class": "CONDOMINIUMS",
       "structure_id": "B0006197"
-    },
-    {
-      "bbl": "3033670041",
-      "address": "1183 PUTNAM AVENUE, Brooklyn",
-      "borough": "Brooklyn",
-      "filing_status": "NO_REPORT_FILED",
-      "dof_class": "WALK-UP APTS:3 FAMILIES",
-      "structure_id": "B0000762"
     },
     {
       "bbl": "3033680055",
@@ -9016,7 +8976,7 @@
       "bbl": "3050590042",
       "address": "400 OCEAN AVENUE, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "STATUS_PENDING",
       "dof_class": "ELEVATOR APT",
       "structure_id": "B0005799"
     },
@@ -9056,7 +9016,7 @@
       "bbl": "3050660031",
       "address": "250 CLARKSON AVENUE, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "SAFE",
       "dof_class": "ELEVATOR APT",
       "structure_id": "B0006538"
     },
@@ -9064,7 +9024,7 @@
       "bbl": "3050660071",
       "address": "261 LENOX ROAD, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "NO_REPORT_FILED",
       "dof_class": "ELEVATOR APT",
       "structure_id": "B0006716"
     },
@@ -9128,7 +9088,7 @@
       "bbl": "3050850045",
       "address": "270 LENOX ROAD, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "SREM",
       "dof_class": "ELEVATOR APT",
       "structure_id": "B0004753"
     },
@@ -9144,7 +9104,7 @@
       "bbl": "3050870014",
       "address": "88 LINDEN BOULEVARD, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "SREM",
       "dof_class": "ELEVATOR APT",
       "structure_id": "B0006705"
     },
@@ -9232,7 +9192,7 @@
       "bbl": "3051590053",
       "address": "405 EAST   16 STREET, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "SAFE",
       "dof_class": "ELEVATOR APT",
       "structure_id": "B0005000"
     },
@@ -9240,7 +9200,7 @@
       "bbl": "3051620020",
       "address": "816 OCEAN AVENUE, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "UNSAFE",
       "dof_class": "ELEVATOR APT",
       "structure_id": "B0007060"
     },
@@ -9560,7 +9520,7 @@
       "bbl": "3053550001",
       "address": "310 BEVERLY ROAD, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "NO_REPORT_FILED",
       "dof_class": "ELEVATOR APT",
       "structure_id": "B0006974"
     },
@@ -9744,7 +9704,7 @@
       "bbl": "3054570006",
       "address": "886 DAHILL ROAD, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "NO_REPORT_FILED",
       "dof_class": "ELEVATOR APT",
       "structure_id": "B0006049"
     },
@@ -9752,7 +9712,7 @@
       "bbl": "3055167508",
       "address": "1575 61 STREET, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "SREM",
       "dof_class": "ELEVATOR APTS:SEMI-FIREPROOF(W/O STORES)",
       "structure_id": "B0002911"
     },
@@ -10296,7 +10256,7 @@
       "bbl": "3061337501",
       "address": "9935 SHORE ROAD, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "NO_REPORT_FILED",
       "dof_class": "CONDOMINIUMS",
       "structure_id": "B0005565"
     },
@@ -10336,7 +10296,7 @@
       "bbl": "3062410036",
       "address": "7608 BAY PARKWAY, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "SREM",
       "dof_class": "ELEVATOR APTS:SEMI-FIREPROOF(W STORES)",
       "structure_id": "B0003880"
     },
@@ -11016,7 +10976,7 @@
       "bbl": "3067570043",
       "address": "1958 OCEAN AVENUE, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "SAFE",
       "dof_class": "RESIDENCE-MULTI USE:PRIMARY 3 FAMILY W STORE/OFFICE",
       "structure_id": "B0000847"
     },
@@ -11155,14 +11115,6 @@
       "filing_status": "NO_REPORT_FILED",
       "dof_class": "ELEVATOR APTS:SEMI-FIREPROOF(W STORES)",
       "structure_id": "B0003185"
-    },
-    {
-      "bbl": "3067960009",
-      "address": "1710 EAST 14 STREET, Brooklyn",
-      "borough": "Brooklyn",
-      "filing_status": "NO_REPORT_FILED",
-      "dof_class": "STORES WITH APARTMENTS ABOVE",
-      "structure_id": "B0000529"
     },
     {
       "bbl": "3067960026",
@@ -11704,7 +11656,7 @@
       "bbl": "3072997501",
       "address": "2417 OCEAN AVENUE, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "NO_REPORT_FILED",
       "dof_class": "CONDOMINIUMS:SPECIAL CONDO BILLING LOT",
       "structure_id": "B0003141"
     },
@@ -11968,7 +11920,7 @@
       "bbl": "3074220040",
       "address": "2939 AVENUE Y, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "STATUS_PENDING",
       "dof_class": "ELEVATOR APTS:CO-OP(OTHER THAN CONDOS)",
       "structure_id": "B0000980"
     },
@@ -12232,7 +12184,7 @@
       "bbl": "3076110054",
       "address": "2398 NOSTRAND AVENUE, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "SREM",
       "dof_class": "ELEVATOR APTS:SEMI-FIREPROOF(W/O STORES)",
       "structure_id": "B0002984"
     },
@@ -12347,14 +12299,6 @@
       "filing_status": "SAFE",
       "dof_class": "ELEVATOR APT",
       "structure_id": "B0006742"
-    },
-    {
-      "bbl": "3077280001",
-      "address": "4409 AVENUE H, Brooklyn",
-      "borough": "Brooklyn",
-      "filing_status": "NO_REPORT_FILED",
-      "dof_class": "WAREHOUSE",
-      "structure_id": "B0005699"
     },
     {
       "bbl": "3078130106",
@@ -12880,7 +12824,7 @@
       "bbl": "3088150042",
       "address": "3030 EMMONS AVENUE, Brooklyn",
       "borough": "Brooklyn",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "SAFE",
       "dof_class": "ELEVATOR APT",
       "structure_id": "B0006902"
     },
@@ -13520,7 +13464,7 @@
       "bbl": "4005020041",
       "address": "11-15 BROADWAY, Queens",
       "borough": "Queens",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "UNSAFE",
       "dof_class": "ELEVATOR APT",
       "structure_id": "Q0006419"
     },
@@ -13760,7 +13704,7 @@
       "bbl": "4005780013",
       "address": "30-91 CRESCENT STREET, Queens",
       "borough": "Queens",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "SREM",
       "dof_class": "ELEVATOR APT",
       "structure_id": "Q0005493"
     },
@@ -13800,7 +13744,7 @@
       "bbl": "4005810033",
       "address": "33-43 CRESCENT STREET, Queens",
       "borough": "Queens",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "STATUS_PENDING",
       "dof_class": "ELEVATOR APTS:SEMI-FIREPROOF(W/O STORES)",
       "structure_id": "Q0000512"
     },
@@ -14016,7 +13960,7 @@
       "bbl": "4006570017",
       "address": "31-61 37 STREET, Queens",
       "borough": "Queens",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "SAFE",
       "dof_class": "ELEVATOR APTS:SEMI-FIREPROOF(W STORES)",
       "structure_id": "Q0004136"
     },
@@ -14749,14 +14693,6 @@
       "structure_id": "Q0004189"
     },
     {
-      "bbl": "4011850001",
-      "address": "62-02 NORTHERN BOULEVARD, Queens",
-      "borough": "Queens",
-      "filing_status": "NO_REPORT_FILED",
-      "dof_class": "GARAGES & GAS STATIONS:GARAGE WITH SHOWROOM",
-      "structure_id": "Q0000535"
-    },
-    {
       "bbl": "4011880055",
       "address": "60-11 BROADWAY, Queens",
       "borough": "Queens",
@@ -15072,7 +15008,7 @@
       "bbl": "4013350058",
       "address": "40-22 61 STREET, Queens",
       "borough": "Queens",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "NO_REPORT_FILED",
       "dof_class": "ELEVATOR APT",
       "structure_id": "Q0004851"
     },
@@ -16624,7 +16560,7 @@
       "bbl": "4024767501",
       "address": "51-33 GOLDSMITH STREET, Queens",
       "borough": "Queens",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "SREM",
       "dof_class": "CONDOMINIUMS:SPECIAL CONDO BILLING LOT",
       "structure_id": "Q0003235"
     },
@@ -17568,7 +17504,7 @@
       "bbl": "4045740061",
       "address": "162-21 POWELLS COVE BOULEVARD, Queens",
       "borough": "Queens",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "SAFE",
       "dof_class": "ELEVATOR APT",
       "structure_id": "Q0005299"
     },
@@ -18377,8 +18313,8 @@
       "address": "153-01 NORTHERN BOULEVARD, Queens",
       "borough": "Queens",
       "filing_status": "NO_REPORT_FILED",
-      "dof_class": "STORE BUILDING",
-      "structure_id": "Q0006498"
+      "dof_class": "STORES WITH APARTMENTS ABOVE",
+      "structure_id": "Q0002327"
     },
     {
       "bbl": "4053010033",
@@ -18560,7 +18496,7 @@
       "bbl": "4061760058",
       "address": "36-35 BELL BOULEVARD, Queens",
       "borough": "Queens",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "SAFE",
       "dof_class": "OFFICE BUILDINGS",
       "structure_id": "Q0004923"
     },
@@ -19056,7 +18992,7 @@
       "bbl": "4092810044",
       "address": "129-11 JAMAICA AVENUE, Queens",
       "borough": "Queens",
-      "filing_status": "NO_REPORT_FILED",
+      "filing_status": "STATUS_PENDING",
       "dof_class": "ELEVATOR APT",
       "structure_id": "Q0004965"
     },
@@ -19392,7 +19328,7 @@
       "bbl": "4097140018",
       "address": "141-05 PERSHING CRESCENT, Queens",
       "borough": "Queens",
-      "filing_status": "STATUS_PENDING",
+      "filing_status": "SAFE",
       "dof_class": "ELEVATOR APT",
       "structure_id": "Q0004895"
     },
@@ -20301,6 +20237,14 @@
       "structure_id": "Q0006764"
     },
     {
+      "bbl": "4158177501",
+      "address": "120 BEACH   26 STREET, Queens",
+      "borough": "Queens",
+      "filing_status": "STATUS_PENDING",
+      "dof_class": "CONDOMINIUMS",
+      "structure_id": "Q0007067"
+    },
+    {
       "bbl": "4158530040",
       "address": "4515 ROCKAWAY BEACH BOULEVARD, Queens",
       "borough": "Queens",
@@ -20315,6 +20259,14 @@
       "filing_status": "NO_REPORT_FILED",
       "dof_class": "ELEVATOR APT",
       "structure_id": "Q0005997"
+    },
+    {
+      "bbl": "4159390106",
+      "address": "6804 TIDES ROAD, Queens",
+      "borough": "Queens",
+      "filing_status": "NO_REPORT_FILED",
+      "dof_class": "ELEVATOR APT",
+      "structure_id": "Q0007066"
     },
     {
       "bbl": "4159550003",
@@ -20663,13 +20615,6 @@
   ],
   "ours_only_bbls": [
     {
-      "bbl": "1000050010",
-      "address": "115 BROAD STREET",
-      "bldgclass": "D5",
-      "garage_type": "under_residential",
-      "risk_score": 26
-    },
-    {
       "bbl": "1000130027",
       "address": "25 BROADWAY",
       "bldgclass": "O4",
@@ -20695,7 +20640,7 @@
       "address": "56 GREENWICH STREET",
       "bldgclass": "G1",
       "garage_type": "standalone",
-      "risk_score": 52
+      "risk_score": 67
     },
     {
       "bbl": "1000270009",
@@ -20745,6 +20690,13 @@
       "bldgclass": "RM",
       "garage_type": "under_residential",
       "risk_score": 40
+    },
+    {
+      "bbl": "1001890029",
+      "address": "26 NORTH MOORE STREET",
+      "bldgclass": "G1",
+      "garage_type": "standalone",
+      "risk_score": 30
     },
     {
       "bbl": "1001907509",
@@ -20863,7 +20815,7 @@
       "address": "330 EAST 8 STREET",
       "bldgclass": "S2",
       "garage_type": "under_commercial",
-      "risk_score": 55
+      "risk_score": 76
     },
     {
       "bbl": "1004430044",
@@ -20891,7 +20843,7 @@
       "address": "220 EAST 9 STREET",
       "bldgclass": "G1",
       "garage_type": "standalone",
-      "risk_score": 46
+      "risk_score": 43
     },
     {
       "bbl": "1004807504",
@@ -20940,7 +20892,7 @@
       "address": "132 4 AVENUE",
       "bldgclass": "H1",
       "garage_type": "institutional",
-      "risk_score": 40
+      "risk_score": 47
     },
     {
       "bbl": "1005790011",
@@ -21101,7 +21053,7 @@
       "address": "306 8 AVENUE",
       "bldgclass": "RM",
       "garage_type": "under_residential",
-      "risk_score": 15
+      "risk_score": 17
     },
     {
       "bbl": "1007780025",
@@ -21171,7 +21123,7 @@
       "address": "34 EAST 35TH STREET",
       "bldgclass": "D6",
       "garage_type": "under_residential",
-      "risk_score": 15
+      "risk_score": 25
     },
     {
       "bbl": "1008740058",
@@ -21311,7 +21263,7 @@
       "address": "501 WEST 51 STREET",
       "bldgclass": "P5",
       "garage_type": "other",
-      "risk_score": 68
+      "risk_score": 65
     },
     {
       "bbl": "1010810080",
@@ -21409,7 +21361,7 @@
       "address": "1992 BROADWAY",
       "bldgclass": "RM",
       "garage_type": "under_residential",
-      "risk_score": 45
+      "risk_score": 40
     },
     {
       "bbl": "1011717513",
@@ -21563,7 +21515,7 @@
       "address": "118 EAST 60 STREET",
       "bldgclass": "D4",
       "garage_type": "under_residential",
-      "risk_score": 76
+      "risk_score": 75
     },
     {
       "bbl": "1014130001",
@@ -21584,7 +21536,7 @@
       "address": "201 EAST 69 STREET",
       "bldgclass": "D6",
       "garage_type": "under_residential",
-      "risk_score": 48
+      "risk_score": 51
     },
     {
       "bbl": "1014260005",
@@ -21612,7 +21564,7 @@
       "address": "419 EAST 60TH STREET",
       "bldgclass": "D8",
       "garage_type": "under_residential",
-      "risk_score": 49
+      "risk_score": 51
     },
     {
       "bbl": "1014557501",
@@ -21696,7 +21648,7 @@
       "address": "400 EAST 84TH STREET",
       "bldgclass": "RM",
       "garage_type": "under_residential",
-      "risk_score": 45
+      "risk_score": 40
     },
     {
       "bbl": "1016007502",
@@ -21948,7 +21900,7 @@
       "address": "WEST 145TH STREET",
       "bldgclass": "K9",
       "garage_type": "under_commercial",
-      "risk_score": 88
+      "risk_score": 70
     },
     {
       "bbl": "1020150006",
@@ -22123,7 +22075,7 @@
       "address": "4168 9 AVENUE",
       "bldgclass": "G1",
       "garage_type": "standalone",
-      "risk_score": 48
+      "risk_score": 45
     },
     {
       "bbl": "1022157503",
@@ -22137,7 +22089,7 @@
       "address": "3896 10 AVENUE",
       "bldgclass": "G1",
       "garage_type": "standalone",
-      "risk_score": 38
+      "risk_score": 35
     },
     {
       "bbl": "1022430270",
@@ -22263,7 +22215,7 @@
       "address": "101 LINCOLN AVENUE",
       "bldgclass": "D6",
       "garage_type": "under_residential",
-      "risk_score": 27
+      "risk_score": 26
     },
     {
       "bbl": "2023170010",
@@ -22396,7 +22348,7 @@
       "address": "261 GRAND CONCOURSE",
       "bldgclass": "D1",
       "garage_type": "under_residential",
-      "risk_score": 17
+      "risk_score": 32
     },
     {
       "bbl": "2023440027",
@@ -22410,7 +22362,7 @@
       "address": "120 EAST 144 STREET",
       "bldgclass": "D1",
       "garage_type": "under_residential",
-      "risk_score": 17
+      "risk_score": 15
     },
     {
       "bbl": "2023450014",
@@ -22634,7 +22586,7 @@
       "address": "289 EAST 161 STREET",
       "bldgclass": "D7",
       "garage_type": "under_residential",
-      "risk_score": 15
+      "risk_score": 25
     },
     {
       "bbl": "2024240017",
@@ -22837,7 +22789,7 @@
       "address": "701 EAST 134 STREET",
       "bldgclass": "E9",
       "garage_type": "other",
-      "risk_score": 56
+      "risk_score": 50
     },
     {
       "bbl": "2025680063",
@@ -23022,11 +22974,11 @@
       "risk_score": 51
     },
     {
-      "bbl": "2026040270",
-      "address": "1025 EAST 149 STREET",
-      "bldgclass": "E9",
+      "bbl": "2026050040",
+      "address": "10-01 HAZEN STREET",
+      "bldgclass": "Y3",
       "garage_type": "other",
-      "risk_score": 30
+      "risk_score": 45
     },
     {
       "bbl": "2026070009",
@@ -23082,7 +23034,7 @@
       "address": "TRINITY AVENUE",
       "bldgclass": "D7",
       "garage_type": "under_residential",
-      "risk_score": 36
+      "risk_score": 30
     },
     {
       "bbl": "2026230173",
@@ -23138,7 +23090,7 @@
       "address": "845 EAST 167 STREET",
       "bldgclass": "M9",
       "garage_type": "institutional",
-      "risk_score": 45
+      "risk_score": 48
     },
     {
       "bbl": "2027000033",
@@ -23306,7 +23258,7 @@
       "address": "1156 EAST 165 STRREET",
       "bldgclass": "D7",
       "garage_type": "under_residential",
-      "risk_score": 30
+      "risk_score": 34
     },
     {
       "bbl": "2027570092",
@@ -23320,7 +23272,7 @@
       "address": "1286 WESTCHESTER AVENUE",
       "bldgclass": "K1",
       "garage_type": "under_commercial",
-      "risk_score": 46
+      "risk_score": 43
     },
     {
       "bbl": "2027610087",
@@ -23383,7 +23335,7 @@
       "address": "650 CASANOVA STREET",
       "bldgclass": "G1",
       "garage_type": "standalone",
-      "risk_score": 32
+      "risk_score": 27
     },
     {
       "bbl": "2027650284",
@@ -23873,7 +23825,7 @@
       "address": "1650 UNDERCLIFF AVENUE",
       "bldgclass": "D7",
       "garage_type": "under_residential",
-      "risk_score": 15
+      "risk_score": 24
     },
     {
       "bbl": "2028800091",
@@ -24272,7 +24224,7 @@
       "address": "2380 HOFFMAN STREET",
       "bldgclass": "K2",
       "garage_type": "under_commercial",
-      "risk_score": 35
+      "risk_score": 36
     },
     {
       "bbl": "2030670048",
@@ -24447,7 +24399,7 @@
       "address": "2476 JEROME AVENUE",
       "bldgclass": "G1",
       "garage_type": "standalone",
-      "risk_score": 77
+      "risk_score": 67
     },
     {
       "bbl": "2031900056",
@@ -24504,13 +24456,6 @@
       "bldgclass": "C1",
       "garage_type": "under_residential",
       "risk_score": 15
-    },
-    {
-      "bbl": "2032260100",
-      "address": "110 WEST KINGSBRIDGE RD",
-      "bldgclass": "I1",
-      "garage_type": "institutional",
-      "risk_score": 62
     },
     {
       "bbl": "2032330065",
@@ -24615,7 +24560,7 @@
       "address": "3311 GILES PLACE",
       "bldgclass": "D4",
       "garage_type": "under_residential",
-      "risk_score": 60
+      "risk_score": 56
     },
     {
       "bbl": "2032580120",
@@ -24748,7 +24693,7 @@
       "address": "2716 MARION AVENUE",
       "bldgclass": "D4",
       "garage_type": "under_residential",
-      "risk_score": 48
+      "risk_score": 50
     },
     {
       "bbl": "2032860034",
@@ -24881,7 +24826,7 @@
       "address": "3202 BAINBRIDGE AVENUE",
       "bldgclass": "D6",
       "garage_type": "under_residential",
-      "risk_score": 29
+      "risk_score": 30
     },
     {
       "bbl": "2033430170",
@@ -25014,7 +24959,7 @@
       "address": "STORY AVENUE",
       "bldgclass": "D1",
       "garage_type": "under_residential",
-      "risk_score": 32
+      "risk_score": 35
     },
     {
       "bbl": "2036720001",
@@ -25273,7 +25218,7 @@
       "address": "1840 EAST TREMONT AVENUE",
       "bldgclass": "K1",
       "garage_type": "under_commercial",
-      "risk_score": 59
+      "risk_score": 60
     },
     {
       "bbl": "2039270001",
@@ -25308,7 +25253,7 @@
       "address": "2040 EAST TREMONT AVENUE",
       "bldgclass": "G1",
       "garage_type": "standalone",
-      "risk_score": 69
+      "risk_score": 70
     },
     {
       "bbl": "2039480047",
@@ -25455,7 +25400,7 @@
       "address": "1501 WILLIAMSBRIDGE ROAD",
       "bldgclass": "K5",
       "garage_type": "under_commercial",
-      "risk_score": 31
+      "risk_score": 33
     },
     {
       "bbl": "2040800015",
@@ -25581,7 +25526,7 @@
       "address": "1400 PELHAM PARKWAY SOUTH",
       "bldgclass": "I1",
       "garage_type": "institutional",
-      "risk_score": 100
+      "risk_score": 98
     },
     {
       "bbl": "2042090001",
@@ -25700,7 +25645,7 @@
       "address": "2135 COLONIAL AVENUE",
       "bldgclass": "D1",
       "garage_type": "under_residential",
-      "risk_score": 15
+      "risk_score": 18
     },
     {
       "bbl": "2042520009",
@@ -25756,7 +25701,7 @@
       "address": "801 NEILL AVENUE",
       "bldgclass": "D3",
       "garage_type": "under_residential",
-      "risk_score": 65
+      "risk_score": 58
     },
     {
       "bbl": "2042930005",
@@ -25784,7 +25729,7 @@
       "address": "900 LYDIG AVENUE",
       "bldgclass": "D4",
       "garage_type": "under_residential",
-      "risk_score": 51
+      "risk_score": 54
     },
     {
       "bbl": "2043100001",
@@ -26823,13 +26768,6 @@
       "risk_score": 25
     },
     {
-      "bbl": "2058512105",
-      "address": "6425 BROADWAY",
-      "bldgclass": "D3",
-      "garage_type": "under_residential",
-      "risk_score": 58
-    },
-    {
       "bbl": "2058552252",
       "address": "5774 MOSHOLU AVENUE",
       "bldgclass": "C7",
@@ -27282,7 +27220,7 @@
       "address": "395 CARROLL ST",
       "bldgclass": "D7",
       "garage_type": "under_residential",
-      "risk_score": 28
+      "risk_score": 31
     },
     {
       "bbl": "3004480065",
@@ -27506,7 +27444,7 @@
       "address": "21 BEARD STREET",
       "bldgclass": "K8",
       "garage_type": "under_commercial",
-      "risk_score": 39
+      "risk_score": 42
     },
     {
       "bbl": "3006270038",
@@ -27737,7 +27675,7 @@
       "address": "420 42 STREET",
       "bldgclass": "RM",
       "garage_type": "under_residential",
-      "risk_score": 38
+      "risk_score": 39
     },
     {
       "bbl": "3007270007",
@@ -27800,7 +27738,7 @@
       "address": "4923 2 AVENUE",
       "bldgclass": "H9",
       "garage_type": "institutional",
-      "risk_score": 47
+      "risk_score": 30
     },
     {
       "bbl": "3008007501",
@@ -28031,7 +27969,7 @@
       "address": "55 2 AVENUE",
       "bldgclass": "G1",
       "garage_type": "standalone",
-      "risk_score": 38
+      "risk_score": 30
     },
     {
       "bbl": "3009960011",
@@ -28094,7 +28032,7 @@
       "address": "228 13TH STREET",
       "bldgclass": "RD",
       "garage_type": "under_residential",
-      "risk_score": 25
+      "risk_score": 15
     },
     {
       "bbl": "3010360018",
@@ -28157,14 +28095,7 @@
       "address": "263 PROSPECT AVENUE",
       "bldgclass": "D1",
       "garage_type": "under_residential",
-      "risk_score": 18
-    },
-    {
-      "bbl": "3010537501",
-      "address": "279 PROSPECT AVENUE",
-      "bldgclass": "RD",
-      "garage_type": "under_residential",
-      "risk_score": 30
+      "risk_score": 33
     },
     {
       "bbl": "3010537503",
@@ -28192,14 +28123,14 @@
       "address": "571 WASHINGTON AVENUE",
       "bldgclass": "GW",
       "garage_type": "standalone",
-      "risk_score": 53
+      "risk_score": 38
     },
     {
       "bbl": "3011250029",
       "address": "1034 ATLANTIC AVENUE",
       "bldgclass": "D7",
       "garage_type": "under_residential",
-      "risk_score": 18
+      "risk_score": 15
     },
     {
       "bbl": "3011250072",
@@ -28332,7 +28263,7 @@
       "address": "575 PARK PLACE",
       "bldgclass": "RR",
       "garage_type": "under_residential",
-      "risk_score": 15
+      "risk_score": 17
     },
     {
       "bbl": "3011680001",
@@ -28580,6 +28511,13 @@
       "risk_score": 45
     },
     {
+      "bbl": "3013480070",
+      "address": "1555 BERGEN STREET",
+      "bldgclass": "G1",
+      "garage_type": "standalone",
+      "risk_score": 45
+    },
+    {
       "bbl": "3013490062",
       "address": "1633 BERGEN STREET",
       "bldgclass": "G1",
@@ -28640,7 +28578,7 @@
       "address": "CROWN STREET",
       "bldgclass": "D6",
       "garage_type": "under_residential",
-      "risk_score": 15
+      "risk_score": 25
     },
     {
       "bbl": "3014250045",
@@ -28773,7 +28711,7 @@
       "address": "50 MOTHER GASTON BLVD",
       "bldgclass": "S1",
       "garage_type": "under_commercial",
-      "risk_score": 56
+      "risk_score": 59
     },
     {
       "bbl": "3015357503",
@@ -28962,7 +28900,7 @@
       "address": "450 BEDFORD AVENUE",
       "bldgclass": "RD",
       "garage_type": "under_residential",
-      "risk_score": 44
+      "risk_score": 45
     },
     {
       "bbl": "3017157503",
@@ -29179,7 +29117,7 @@
       "address": "400 HERKIMER STREET",
       "bldgclass": "D1",
       "garage_type": "under_residential",
-      "risk_score": 49
+      "risk_score": 52
     },
     {
       "bbl": "3018720044",
@@ -29221,7 +29159,7 @@
       "address": "35 SKILLMAN STREET",
       "bldgclass": "R4",
       "garage_type": "under_residential",
-      "risk_score": 45
+      "risk_score": 44
     },
     {
       "bbl": "3018880081",
@@ -29550,7 +29488,7 @@
       "address": "37 SOUTH 10 STREET",
       "bldgclass": "R4",
       "garage_type": "under_residential",
-      "risk_score": 25
+      "risk_score": 29
     },
     {
       "bbl": "3021357506",
@@ -29655,7 +29593,7 @@
       "address": "446 MARCY AVENUE",
       "bldgclass": "RM",
       "garage_type": "under_residential",
-      "risk_score": 26
+      "risk_score": 29
     },
     {
       "bbl": "3022647522",
@@ -29893,7 +29831,7 @@
       "address": "80 AINSLIE STREET",
       "bldgclass": "D7",
       "garage_type": "under_residential",
-      "risk_score": 28
+      "risk_score": 25
     },
     {
       "bbl": "3023770012",
@@ -30061,7 +29999,7 @@
       "address": "75 DUPONT STREET",
       "bldgclass": "D7",
       "garage_type": "under_residential",
-      "risk_score": 15
+      "risk_score": 25
     },
     {
       "bbl": "3024880040",
@@ -30383,7 +30321,7 @@
       "address": "38 VARICK STREET",
       "bldgclass": "O2",
       "garage_type": "under_commercial",
-      "risk_score": 16
+      "risk_score": 10
     },
     {
       "bbl": "3026790046",
@@ -30391,6 +30329,13 @@
       "bldgclass": "D1",
       "garage_type": "under_residential",
       "risk_score": 20
+    },
+    {
+      "bbl": "3026797503",
+      "address": "868 LORIMER STREET",
+      "bldgclass": "RM",
+      "garage_type": "under_residential",
+      "risk_score": 18
     },
     {
       "bbl": "3026830030",
@@ -30488,7 +30433,7 @@
       "address": "64 BAYARD STREET",
       "bldgclass": "D3",
       "garage_type": "under_residential",
-      "risk_score": 15
+      "risk_score": 30
     },
     {
       "bbl": "3027240018",
@@ -30579,7 +30524,7 @@
       "address": "710 METROPOLITAN AVENUE",
       "bldgclass": "RM",
       "garage_type": "under_residential",
-      "risk_score": 55
+      "risk_score": 65
     },
     {
       "bbl": "3027907504",
@@ -30628,7 +30573,7 @@
       "address": "251 LOMBARDY STREET",
       "bldgclass": "O5",
       "garage_type": "under_commercial",
-      "risk_score": 59
+      "risk_score": 51
     },
     {
       "bbl": "3028210001",
@@ -30761,7 +30706,7 @@
       "address": "414 MASPETH AVENUE",
       "bldgclass": "E9",
       "garage_type": "other",
-      "risk_score": 68
+      "risk_score": 59
     },
     {
       "bbl": "3029290053",
@@ -31132,7 +31077,7 @@
       "address": "1010 BUSHWICK AVENUE",
       "bldgclass": "D7",
       "garage_type": "under_residential",
-      "risk_score": 32
+      "risk_score": 28
     },
     {
       "bbl": "3033210152",
@@ -31286,7 +31231,7 @@
       "address": "203 SUTTER AVENUE",
       "bldgclass": "D6",
       "garage_type": "under_residential",
-      "risk_score": 15
+      "risk_score": 18
     },
     {
       "bbl": "3035250002",
@@ -31314,7 +31259,7 @@
       "address": "280 LIVONIA AVENUE",
       "bldgclass": "D9",
       "garage_type": "under_residential",
-      "risk_score": 30
+      "risk_score": 31
     },
     {
       "bbl": "3036190001",
@@ -31797,7 +31742,7 @@
       "address": "999 LIBERTY AVENUE",
       "bldgclass": "D7",
       "garage_type": "under_residential",
-      "risk_score": 26
+      "risk_score": 27
     },
     {
       "bbl": "3041660032",
@@ -32532,7 +32477,7 @@
       "address": "3205 FARRAGUT ROAD",
       "bldgclass": "D1",
       "garage_type": "under_residential",
-      "risk_score": 95
+      "risk_score": 97
     },
     {
       "bbl": "3050080001",
@@ -32602,7 +32547,7 @@
       "address": "644 PARKSIDE AVENUE",
       "bldgclass": "O5",
       "garage_type": "under_commercial",
-      "risk_score": 20
+      "risk_score": 17
     },
     {
       "bbl": "3050570026",
@@ -32952,7 +32897,7 @@
       "address": "350 CONEY ISLAND AVENUE",
       "bldgclass": "W1",
       "garage_type": "other",
-      "risk_score": 65
+      "risk_score": 67
     },
     {
       "bbl": "3053230001",
@@ -33029,7 +32974,7 @@
       "address": "105 CORTELYOU ROAD",
       "bldgclass": "M1",
       "garage_type": "institutional",
-      "risk_score": 55
+      "risk_score": 56
     },
     {
       "bbl": "3053757501",
@@ -33233,6 +33178,13 @@
       "bldgclass": "E2",
       "garage_type": "other",
       "risk_score": 45
+    },
+    {
+      "bbl": "3055867502",
+      "address": "4002 10TH AVE",
+      "bldgclass": "RM",
+      "garage_type": "under_residential",
+      "risk_score": 15
     },
     {
       "bbl": "3055917513",
@@ -33491,7 +33443,7 @@
       "address": "728 61 STREET",
       "bldgclass": "K4",
       "garage_type": "under_commercial",
-      "risk_score": 50
+      "risk_score": 52
     },
     {
       "bbl": "3057940150",
@@ -33897,7 +33849,7 @@
       "address": "1210 OCEAN PARKWAY",
       "bldgclass": "D8",
       "garage_type": "under_residential",
-      "risk_score": 15
+      "risk_score": 18
     },
     {
       "bbl": "3065410024",
@@ -34632,7 +34584,7 @@
       "address": "486 NEPTUNE AVENUE",
       "bldgclass": "RM",
       "garage_type": "under_residential",
-      "risk_score": 77
+      "risk_score": 71
     },
     {
       "bbl": "3072997503",
@@ -34716,7 +34668,7 @@
       "address": "2615 EAST 17 STREET",
       "bldgclass": "RM",
       "garage_type": "under_residential",
-      "risk_score": 41
+      "risk_score": 38
     },
     {
       "bbl": "3074790025",
@@ -34751,7 +34703,7 @@
       "address": "2401 NOSTRAND AVENUE",
       "bldgclass": "D7",
       "garage_type": "under_residential",
-      "risk_score": 55
+      "risk_score": 45
     },
     {
       "bbl": "3076207501",
@@ -35220,7 +35172,7 @@
       "address": "1146 EAST 92 STREET",
       "bldgclass": "M9",
       "garage_type": "institutional",
-      "risk_score": 50
+      "risk_score": 40
     },
     {
       "bbl": "3082030011",
@@ -36046,7 +35998,7 @@
       "address": "53-16 35 STREET",
       "bldgclass": "O5",
       "garage_type": "under_commercial",
-      "risk_score": 45
+      "risk_score": 39
     },
     {
       "bbl": "4002990022",
@@ -36410,7 +36362,7 @@
       "address": "38-17 23 STREET",
       "bldgclass": "E9",
       "garage_type": "other",
-      "risk_score": 35
+      "risk_score": 33
     },
     {
       "bbl": "4003890012",
@@ -36518,18 +36470,11 @@
       "risk_score": 25
     },
     {
-      "bbl": "4004170003",
-      "address": "41-21 28 STREET",
-      "bldgclass": "D6",
-      "garage_type": "under_residential",
-      "risk_score": 15
-    },
-    {
       "bbl": "4004260005",
       "address": "22-05 43 AVENUE",
       "bldgclass": "G1",
       "garage_type": "standalone",
-      "risk_score": 45
+      "risk_score": 48
     },
     {
       "bbl": "4004307501",
@@ -36599,7 +36544,7 @@
       "address": "11-49 44TH DRIVE",
       "bldgclass": "D6",
       "garage_type": "under_residential",
-      "risk_score": 15
+      "risk_score": 18
     },
     {
       "bbl": "4004470040",
@@ -36844,7 +36789,7 @@
       "address": "31-48 CRESCENT STREET",
       "bldgclass": "D1",
       "garage_type": "under_residential",
-      "risk_score": 15
+      "risk_score": 18
     },
     {
       "bbl": "4005727501",
@@ -36893,7 +36838,7 @@
       "address": "30-27 30 STREET",
       "bldgclass": "RM",
       "garage_type": "under_residential",
-      "risk_score": 35
+      "risk_score": 39
     },
     {
       "bbl": "4005967502",
@@ -37250,7 +37195,7 @@
       "address": "44-01 NORTHERN BOULEVARD",
       "bldgclass": "D7",
       "garage_type": "under_residential",
-      "risk_score": 15
+      "risk_score": 25
     },
     {
       "bbl": "4007170025",
@@ -37537,7 +37482,7 @@
       "address": "25-65 23 STREET",
       "bldgclass": "C7",
       "garage_type": "under_residential",
-      "risk_score": 32
+      "risk_score": 28
     },
     {
       "bbl": "4008840057",
@@ -37908,7 +37853,7 @@
       "address": "72-10 37 AVENUE",
       "bldgclass": "D7",
       "garage_type": "under_residential",
-      "risk_score": 70
+      "risk_score": 62
     },
     {
       "bbl": "4012860030",
@@ -38034,7 +37979,7 @@
       "address": "70-65 QUEENS BOULEVARD",
       "bldgclass": "R4",
       "garage_type": "under_residential",
-      "risk_score": 18
+      "risk_score": 15
     },
     {
       "bbl": "4013527502",
@@ -38146,7 +38091,7 @@
       "address": "1 CLAREMONT TERRACE",
       "bldgclass": "D1",
       "garage_type": "under_residential",
-      "risk_score": 46
+      "risk_score": 40
     },
     {
       "bbl": "4016007501",
@@ -38244,7 +38189,7 @@
       "address": "32-27 111 STREET",
       "bldgclass": "G1",
       "garage_type": "standalone",
-      "risk_score": 48
+      "risk_score": 45
     },
     {
       "bbl": "4017110005",
@@ -38517,7 +38462,7 @@
       "address": "102-23 HORACE HARDING EXPRE",
       "bldgclass": "D6",
       "garage_type": "under_residential",
-      "risk_score": 44
+      "risk_score": 42
     },
     {
       "bbl": "4019640065",
@@ -38587,7 +38532,7 @@
       "address": "104-15 CORONA AVENUE",
       "bldgclass": "R2",
       "garage_type": "under_residential",
-      "risk_score": 25
+      "risk_score": 29
     },
     {
       "bbl": "4020130060",
@@ -40715,14 +40660,14 @@
       "address": "33-75 FARRINGTON STREET",
       "bldgclass": "D3",
       "garage_type": "under_residential",
-      "risk_score": 30
+      "risk_score": 21
     },
     {
       "bbl": "4049500018",
       "address": "33-37 FARRINGTON STREET",
       "bldgclass": "K2",
       "garage_type": "under_commercial",
-      "risk_score": 64
+      "risk_score": 61
     },
     {
       "bbl": "4049500026",
@@ -40820,7 +40765,7 @@
       "address": "39-16 PRINCE STREET",
       "bldgclass": "RM",
       "garage_type": "under_residential",
-      "risk_score": 54
+      "risk_score": 51
     },
     {
       "bbl": "4049740027",
@@ -40869,7 +40814,7 @@
       "address": "139-45 35 AVENUE",
       "bldgclass": "D6",
       "garage_type": "under_residential",
-      "risk_score": 18
+      "risk_score": 30
     },
     {
       "bbl": "4049957501",
@@ -40925,7 +40870,7 @@
       "address": "138-30 NORTHERN BLVD",
       "bldgclass": "RM",
       "garage_type": "under_residential",
-      "risk_score": 9
+      "risk_score": 7
     },
     {
       "bbl": "4050110034",
@@ -40988,7 +40933,7 @@
       "address": "38-11 PARSONS BOULEVARD",
       "bldgclass": "M9",
       "garage_type": "institutional",
-      "risk_score": 46
+      "risk_score": 42
     },
     {
       "bbl": "4050240011",
@@ -41331,7 +41276,7 @@
       "address": "132-26 AVERY AVENUE",
       "bldgclass": "RM",
       "garage_type": "under_residential",
-      "risk_score": 15
+      "risk_score": 18
     },
     {
       "bbl": "4051220022",
@@ -41485,7 +41430,7 @@
       "address": "154-19 NORTHERN BOULEVARD",
       "bldgclass": "O5",
       "garage_type": "under_commercial",
-      "risk_score": 43
+      "risk_score": 40
     },
     {
       "bbl": "4052660019",
@@ -41786,7 +41731,7 @@
       "address": "136-20 BOOTH MEMORIAL AVENUE",
       "bldgclass": "RM",
       "garage_type": "under_residential",
-      "risk_score": 30
+      "risk_score": 20
     },
     {
       "bbl": "4063760025",
@@ -41968,7 +41913,7 @@
       "address": "185-23 UNION TURNPIKE",
       "bldgclass": "O5",
       "garage_type": "under_commercial",
-      "risk_score": 30
+      "risk_score": 15
     },
     {
       "bbl": "4072030037",
@@ -41989,7 +41934,7 @@
       "address": "210-12 NORTHERN BOULEVARD",
       "bldgclass": "O1",
       "garage_type": "under_commercial",
-      "risk_score": 47
+      "risk_score": 37
     },
     {
       "bbl": "4073090025",
@@ -42122,7 +42067,7 @@
       "address": "54-47 LITTLE NECK PARKWAY",
       "bldgclass": "M1",
       "garage_type": "institutional",
-      "risk_score": 20
+      "risk_score": 25
     },
     {
       "bbl": "4082867504",
@@ -42682,7 +42627,7 @@
       "address": "88-28 VAN WYCK EXPRESSWAY",
       "bldgclass": "G1",
       "garage_type": "standalone",
-      "risk_score": 38
+      "risk_score": 36
     },
     {
       "bbl": "4096190019",
@@ -42836,7 +42781,7 @@
       "address": "148-15 89 AVENUE",
       "bldgclass": "D3",
       "garage_type": "under_residential",
-      "risk_score": 22
+      "risk_score": 20
     },
     {
       "bbl": "4096980017",
@@ -43371,6 +43316,13 @@
       "risk_score": 45
     },
     {
+      "bbl": "4108340033",
+      "address": "205-20 JAMAICA AVENUE",
+      "bldgclass": "K6",
+      "garage_type": "under_commercial",
+      "risk_score": 59
+    },
+    {
       "bbl": "4108350028",
       "address": "208-22 JAMAICA AVENUE",
       "bldgclass": "K1",
@@ -43403,7 +43355,7 @@
       "address": "218-42 HEMPSTEAD AVENUE",
       "bldgclass": "G1",
       "garage_type": "standalone",
-      "risk_score": 45
+      "risk_score": 46
     },
     {
       "bbl": "4111440026",
@@ -43704,7 +43656,7 @@
       "address": "125-02 MERRICK BOULEVARD",
       "bldgclass": "G1",
       "garage_type": "standalone",
-      "risk_score": 51
+      "risk_score": 54
     },
     {
       "bbl": "4125410055",
@@ -43823,7 +43775,7 @@
       "address": "147-35 FARMERS BOULEVARD",
       "bldgclass": "E1",
       "garage_type": "other",
-      "risk_score": 39
+      "risk_score": 41
     },
     {
       "bbl": "4133830054",
@@ -44005,7 +43957,7 @@
       "address": "32-17 FAR ROCKAWAY BLVD",
       "bldgclass": "D7",
       "garage_type": "under_residential",
-      "risk_score": 15
+      "risk_score": 18
     },
     {
       "bbl": "4159800100",
@@ -44526,6 +44478,13 @@
       "risk_score": 50
     },
     {
+      "bbl": "5005030001",
+      "address": "364 BAY STREET",
+      "bldgclass": "K6",
+      "garage_type": "under_commercial",
+      "risk_score": 20
+    },
+    {
       "bbl": "5005050017",
       "address": "404 BAY STREET",
       "bldgclass": "G1",
@@ -44930,6 +44889,13 @@
       "bldgclass": "D4",
       "garage_type": "under_residential",
       "risk_score": 60
+    },
+    {
+      "bbl": "5028420030",
+      "address": "66 WILLOW AVENUE",
+      "bldgclass": "O5",
+      "garage_type": "under_commercial",
+      "risk_score": 45
     },
     {
       "bbl": "5029040056",

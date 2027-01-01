@@ -90,13 +90,22 @@
     "job_description": "New 200 amp 3p panel & 23 EV chargers"
   },
   {
-    "bbl": "1007990035",
-    "filing_date": "2025-10-28",
-    "filing_status": "Permit Issued",
+    "bbl": "1016040023",
+    "filing_date": "2024-01-30",
+    "filing_status": "Approved",
     "job_status": "Job in Process",
-    "filing_number": "I1",
+    "filing_number": "P1",
     "keyword": "CHARGING STATION",
-    "job_description": "FOR CHARGING STATION: INSTALL 4 LINES 110VTS 20AMPS FOR 4 DUPLEX OUTLET CHARGER AND 2 110VTS 20AMPS OUTLETS FOR VIDEO CAMERAS"
+    "job_description": "Car Charging Stations"
+  },
+  {
+    "bbl": "5037440057",
+    "filing_date": "2022-08-11",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "EV charger"
   },
   {
     "bbl": "3075767501",
@@ -1134,6 +1143,15 @@
     "job_description": "WIRING AND INSTALLATION OF 1 ELECTRICAL PANEL AND 15 LEVEL 2 POWER SHARING EV CHARGERSPAA IS TO REMOVE THE 1 METER"
   },
   {
+    "bbl": "3082630021",
+    "filing_date": "2023-01-25",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGING",
+    "job_description": "Install EV Charging Port from first floor panel."
+  },
+  {
     "bbl": "3048450131",
     "filing_date": "2023-01-23",
     "filing_status": "Permit Issued",
@@ -1150,15 +1168,6 @@
     "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "WIRING AND INSTALLATION OF EV CHARGER PANEL AND 12 LEVEL 2 POWER SHARING EV CHARGERS"
-  },
-  {
-    "bbl": "3082630021",
-    "filing_date": "2023-01-25",
-    "filing_status": "Permit Issued",
-    "job_status": "Job in Process",
-    "filing_number": "I1",
-    "keyword": "EV CHARGING",
-    "job_description": "Install EV Charging Port from first floor panel."
   },
   {
     "bbl": "3030780001",
@@ -1719,15 +1728,6 @@
     "job_description": "general wiring lights/outlets/water heater/ev charger/ 100amp panel no feeders no other work done"
   },
   {
-    "bbl": "3062200020",
-    "filing_date": "2023-12-13",
-    "filing_status": "Approved",
-    "job_status": "Job in Process",
-    "filing_number": "P1",
-    "keyword": "EV CHARGER",
-    "job_description": "EV Charger"
-  },
-  {
     "bbl": "3008750045",
     "filing_date": "2023-08-24",
     "filing_status": "Complete",
@@ -1987,6 +1987,15 @@
     "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "INSTALL NEW EV CHARGER"
+  },
+  {
+    "bbl": "3062200020",
+    "filing_date": "2023-12-13",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P1",
+    "keyword": "EV CHARGER",
+    "job_description": "EV Charger"
   },
   {
     "bbl": "3022910001",
@@ -2512,6 +2521,24 @@
   },
   {
     "bbl": "3013020001",
+    "filing_date": "2026-03-10",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P2",
+    "keyword": "EV CHARGING",
+    "job_description": "Wiring Of EV Charging Stations."
+  },
+  {
+    "bbl": "3013020001",
+    "filing_date": "2026-02-02",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P1",
+    "keyword": "EV CHARGING",
+    "job_description": "Wiring Of EV Charging Stations. Advisory Board Approval # BK02924A1"
+  },
+  {
+    "bbl": "3013020001",
     "filing_date": "2024-07-22",
     "filing_status": "Complete",
     "job_status": "Job is complete",
@@ -2543,24 +2570,6 @@
     "filing_status": "Complete",
     "job_status": "Job is complete",
     "filing_number": "I1",
-    "keyword": "EV CHARGING",
-    "job_description": "Wiring Of EV Charging Stations."
-  },
-  {
-    "bbl": "3013020001",
-    "filing_date": "2026-02-02",
-    "filing_status": "Approved",
-    "job_status": "Job in Process",
-    "filing_number": "P1",
-    "keyword": "EV CHARGING",
-    "job_description": "Wiring Of EV Charging Stations. Advisory Board Approval # BK02924A1"
-  },
-  {
-    "bbl": "3013020001",
-    "filing_date": "2026-03-10",
-    "filing_status": "Approved",
-    "job_status": "Job in Process",
-    "filing_number": "P2",
     "keyword": "EV CHARGING",
     "job_description": "Wiring Of EV Charging Stations."
   },
@@ -3348,6 +3357,15 @@
     "job_description": "Installing 33 EV chargers."
   },
   {
+    "bbl": "3012427501",
+    "filing_date": "2025-11-10",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P1",
+    "keyword": "EV CHARGER",
+    "job_description": "Installing 25 New EV ChargersIn references with EPR drawing #BK02517XA3"
+  },
+  {
     "bbl": "3085980062",
     "filing_date": "2025-01-22",
     "filing_status": "Complete",
@@ -3380,15 +3398,6 @@
     "filing_status": "Complete",
     "job_status": "Job is complete",
     "filing_number": "I1",
-    "keyword": "EV CHARGER",
-    "job_description": "Installing 25 New EV ChargersIn references with EPR drawing #BK02517XA3"
-  },
-  {
-    "bbl": "3012427501",
-    "filing_date": "2025-11-10",
-    "filing_status": "Approved",
-    "job_status": "Job in Process",
-    "filing_number": "P1",
     "keyword": "EV CHARGER",
     "job_description": "Installing 25 New EV ChargersIn references with EPR drawing #BK02517XA3"
   },
@@ -3800,8 +3809,8 @@
   {
     "bbl": "3076300027",
     "filing_date": "2025-04-10",
-    "filing_status": "Permit Issued",
-    "job_status": "Job in Process",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
     "filing_number": "I1",
     "keyword": "EV CHARGING",
     "job_description": "INSTALLING 10 NEW LOAD MANAGED L2 EV CHARGING STATIONS IN INDOOR GARAGE"
@@ -3970,19 +3979,19 @@
   },
   {
     "bbl": "3025890013",
-    "filing_date": "2025-05-19",
-    "filing_status": "Permit Issued",
+    "filing_date": "2026-01-22",
+    "filing_status": "Approved",
     "job_status": "Job in Process",
-    "filing_number": "I1",
+    "filing_number": "P1",
     "keyword": "EV CHARGER",
     "job_description": "Installing EV chargers"
   },
   {
     "bbl": "3025890013",
-    "filing_date": "2026-01-22",
-    "filing_status": "Approved",
+    "filing_date": "2025-05-19",
+    "filing_status": "Permit Issued",
     "job_status": "Job in Process",
-    "filing_number": "P1",
+    "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "Installing EV chargers"
   },
@@ -4897,19 +4906,19 @@
   },
   {
     "bbl": "3017560024",
-    "filing_date": "2025-12-30",
-    "filing_status": "Approved",
+    "filing_date": "2025-12-15",
+    "filing_status": "Permit Issued",
     "job_status": "Job in Process",
-    "filing_number": "P1",
+    "filing_number": "I1",
     "keyword": "CHARGING STATION",
     "job_description": "Installing Power to Battery charging station"
   },
   {
     "bbl": "3017560024",
-    "filing_date": "2025-12-15",
-    "filing_status": "Permit Issued",
+    "filing_date": "2025-12-30",
+    "filing_status": "Approved",
     "job_status": "Job in Process",
-    "filing_number": "I1",
+    "filing_number": "P1",
     "keyword": "CHARGING STATION",
     "job_description": "Installing Power to Battery charging station"
   },
@@ -5105,8 +5114,8 @@
   {
     "bbl": "3085920072",
     "filing_date": "2026-02-20",
-    "filing_status": "Permit Issued",
-    "job_status": "Job in Process",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
     "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "Installation of L2 EV Charger"
@@ -5240,8 +5249,8 @@
   {
     "bbl": "3001820049",
     "filing_date": "2026-05-22",
-    "filing_status": "Permit Issued",
-    "job_status": "Job in Process",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
     "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "Receptacle for EV charger ONLY"
@@ -5411,8 +5420,8 @@
   {
     "bbl": "3030327501",
     "filing_date": "2026-10-19",
-    "filing_status": "Permit Issued",
-    "job_status": "Job in Process",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
     "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "Residential EV charger installation and sub-panel in the parking garage - Unit 4A."
@@ -5445,6 +5454,15 @@
     "job_description": "Installing 2 branch circuits for 2 EV Charging stations with two charging nozzles each. Also installing CT4000 Power Management Kit that allows both ports on a dual port station to share a single 40A circuit (Power Share). This kit also allows a CT4000 to be set up to operate at a lower current."
   },
   {
+    "bbl": "3081490300",
+    "filing_date": "2026-12-03",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "S1",
+    "keyword": "EV CHARGER",
+    "job_description": "adding 1 more EV Charger with one nozzle- additional 208v circuit 40A"
+  },
+  {
     "bbl": "3035650030",
     "filing_date": "2026-11-06",
     "filing_status": "Permit Issued",
@@ -5470,6 +5488,33 @@
     "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "Install an EV charger"
+  },
+  {
+    "bbl": "3037140025",
+    "filing_date": "2026-12-04",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "Install dual port EV Charger"
+  },
+  {
+    "bbl": "3051820021",
+    "filing_date": "2026-12-17",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "EV charger"
+  },
+  {
+    "bbl": "3003397503",
+    "filing_date": "2026-12-23",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "Install (12) 40A Level 2 EV chargers in garage on new dedicated meter: 200A 3-ph 120/208V service disconnect, feeder, 200A EV panel, (12) 50A feeders to 4-space MLO enclosures at chargers."
   },
   {
     "bbl": "3023170005",
@@ -7515,15 +7560,6 @@
     "job_description": "Car Charging Stations"
   },
   {
-    "bbl": "1016040023",
-    "filing_date": "2024-01-30",
-    "filing_status": "Approved",
-    "job_status": "Job in Process",
-    "filing_number": "P1",
-    "keyword": "CHARGING STATION",
-    "job_description": "Car Charging Stations"
-  },
-  {
     "bbl": "1000130027",
     "filing_date": "2023-12-14",
     "filing_status": "Complete",
@@ -7651,19 +7687,19 @@
   },
   {
     "bbl": "1011057501",
-    "filing_date": "2024-02-12",
-    "filing_status": "Complete",
-    "job_status": "Job is complete",
-    "filing_number": "I1",
+    "filing_date": "2024-08-07",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P2",
     "keyword": "EV CHARGER",
     "job_description": "EV Chargers"
   },
   {
     "bbl": "1011057501",
-    "filing_date": "2024-08-07",
-    "filing_status": "Approved",
-    "job_status": "Job in Process",
-    "filing_number": "P2",
+    "filing_date": "2024-02-12",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
+    "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "EV Chargers"
   },
@@ -8874,6 +8910,15 @@
     "job_description": "Install EV Chargers"
   },
   {
+    "bbl": "1007990035",
+    "filing_date": "2025-10-28",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "CHARGING STATION",
+    "job_description": "FOR CHARGING STATION: INSTALL 4 LINES 110VTS 20AMPS FOR 4 DUPLEX OUTLET CHARGER AND 2 110VTS 20AMPS OUTLETS FOR VIDEO CAMERAS"
+  },
+  {
     "bbl": "1010070029",
     "filing_date": "2025-10-28",
     "filing_status": "Complete",
@@ -8933,6 +8978,15 @@
     "filing_status": "Permit Issued",
     "job_status": "Job in Process",
     "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "INSTALL NEW 2500AMP/208VOLTS ELECTRICAL SERVICE FOR HVAC AND EV CHARGERS"
+  },
+  {
+    "bbl": "1002750028",
+    "filing_date": "2026-12-27",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P1",
     "keyword": "EV CHARGER",
     "job_description": "INSTALL NEW 2500AMP/208VOLTS ELECTRICAL SERVICE FOR HVAC AND EV CHARGERS"
   },
@@ -9070,6 +9124,15 @@
     "filing_number": "I1",
     "keyword": "CHARGING STATION",
     "job_description": "PROVIDE (2) 40 AMP 3 PHASE FEEEDS FOR TWO FUTURE BATTERY CHARGING STATIONS"
+  },
+  {
+    "bbl": "1015377501",
+    "filing_date": "2026-12-01",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "INSTALL 8 LEVEL 3 EV CHARGERS."
   },
   {
     "bbl": "1021327501",
@@ -10414,19 +10477,19 @@
   },
   {
     "bbl": "4050240024",
-    "filing_date": "2022-08-02",
-    "filing_status": "Complete",
-    "job_status": "Job is complete",
-    "filing_number": "I1",
+    "filing_date": "2023-07-11",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P1",
     "keyword": "EV CHARGING",
     "job_description": "Installation of EV charging stations"
   },
   {
     "bbl": "4050240024",
-    "filing_date": "2023-07-11",
-    "filing_status": "Approved",
-    "job_status": "Job in Process",
-    "filing_number": "P1",
+    "filing_date": "2022-08-02",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
+    "filing_number": "I1",
     "keyword": "EV CHARGING",
     "job_description": "Installation of EV charging stations"
   },
@@ -10494,15 +10557,6 @@
     "job_description": "Install EV Charging Port"
   },
   {
-    "bbl": "4031040101",
-    "filing_date": "2023-03-14",
-    "filing_status": "Approved",
-    "job_status": "Job in Process",
-    "filing_number": "P1",
-    "keyword": "ELECTRIC VEHICLE CHARG",
-    "job_description": "Installation of 12 Electric Vehicle Chargers"
-  },
-  {
     "bbl": "4023610268",
     "filing_date": "2023-10-30",
     "filing_status": "Complete",
@@ -10535,6 +10589,15 @@
     "filing_status": "Complete",
     "job_status": "Job is complete",
     "filing_number": "I1",
+    "keyword": "ELECTRIC VEHICLE CHARG",
+    "job_description": "Installation of 12 Electric Vehicle Chargers"
+  },
+  {
+    "bbl": "4031040101",
+    "filing_date": "2023-03-14",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P1",
     "keyword": "ELECTRIC VEHICLE CHARG",
     "job_description": "Installation of 12 Electric Vehicle Chargers"
   },
@@ -11782,19 +11845,19 @@
   },
   {
     "bbl": "4072020051",
-    "filing_date": "2024-04-15",
-    "filing_status": "Approved",
-    "job_status": "Job in Process",
-    "filing_number": "P1",
+    "filing_date": "2024-01-26",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
+    "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "Amended as per DOB Installing (1) EV charger"
   },
   {
     "bbl": "4072020051",
-    "filing_date": "2024-01-26",
-    "filing_status": "Complete",
-    "job_status": "Job is complete",
-    "filing_number": "I1",
+    "filing_date": "2024-04-15",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P1",
     "keyword": "EV CHARGER",
     "job_description": "Amended as per DOB Installing (1) EV charger"
   },
@@ -12249,6 +12312,15 @@
     "job_description": "Install 33 EV Chargers"
   },
   {
+    "bbl": "4011650027",
+    "filing_date": "2025-06-10",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P3",
+    "keyword": "EV CHARGER",
+    "job_description": "Install of 20 EV Chargers"
+  },
+  {
     "bbl": "4077540050",
     "filing_date": "2024-07-01",
     "filing_status": "Complete",
@@ -12344,15 +12416,6 @@
     "filing_status": "Complete",
     "job_status": "Job is complete",
     "filing_number": "I1",
-    "keyword": "EV CHARGER",
-    "job_description": "Install of 20 EV Chargers"
-  },
-  {
-    "bbl": "4011650027",
-    "filing_date": "2025-06-10",
-    "filing_status": "Approved",
-    "job_status": "Job in Process",
-    "filing_number": "P3",
     "keyword": "EV CHARGER",
     "job_description": "Install of 20 EV Chargers"
   },
@@ -12483,15 +12546,6 @@
     "job_description": "Install of 20 new EV Chargers"
   },
   {
-    "bbl": "4097640063",
-    "filing_date": "2024-09-13",
-    "filing_status": "Approved",
-    "job_status": "Job in Process",
-    "filing_number": "P1",
-    "keyword": "EV CHARGER",
-    "job_description": "install 25 EV chargers and 2 - 200 amp pannels."
-  },
-  {
     "bbl": "4015530001",
     "filing_date": "2024-07-24",
     "filing_status": "Complete",
@@ -12533,6 +12587,15 @@
     "filing_status": "Complete",
     "job_status": "Job is complete",
     "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "install 25 EV chargers and 2 - 200 amp pannels."
+  },
+  {
+    "bbl": "4097640063",
+    "filing_date": "2024-09-13",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P1",
     "keyword": "EV CHARGER",
     "job_description": "install 25 EV chargers and 2 - 200 amp pannels."
   },
@@ -12735,10 +12798,10 @@
     "job_description": "Installing 60amp 2pole lines in parking garage to new EV chargers"
   },
   {
-    "bbl": "4002190034",
+    "bbl": "4002190025",
     "filing_date": "2024-09-10",
-    "filing_status": "Permit Issued",
-    "job_status": "Job in Process",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
     "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "Permit for light, power, EV chargers, and hvac, including feeders to power (5) elevators located within this new building. Scope of work as noted on this application only. Service filed on another application."
@@ -13133,8 +13196,8 @@
   {
     "bbl": "4142531497",
     "filing_date": "2024-12-31",
-    "filing_status": "Permit Issued",
-    "job_status": "Job in Process",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
     "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "Installation of branch circuit and disconnect for EV charger and installation of charger only."
@@ -13165,6 +13228,24 @@
     "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "Install of 5 EV chargers"
+  },
+  {
+    "bbl": "4121940045",
+    "filing_date": "2025-01-08",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "GENERAL WIRING, SERVICE WORK AND INSTALLATION OF EV CHARGER EXTERIOR OF THE BUILDING."
+  },
+  {
+    "bbl": "4121940045",
+    "filing_date": "2026-12-24",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P1",
+    "keyword": "EV CHARGER",
+    "job_description": "GENERAL WIRING, SERVICE WORK AND INSTALLATION OF EV CHARGER EXTERIOR OF THE BUILDING."
   },
   {
     "bbl": "4051370102",
@@ -13412,8 +13493,8 @@
   {
     "bbl": "4060620046",
     "filing_date": "2025-03-11",
-    "filing_status": "Permit Issued",
-    "job_status": "Job in Process",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
     "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "Installing lights in the Basement: 22 1st floor : 26 2nd floor : 20  and Outlets basement : 16 outlets 2nd floor : 23 outlets 1st floor : 20 outlets.  For the basement 1-200 AMPS meter1-panel 30 breakers One set 3/0 wire  1- switch 200AMPS. PAA being filed to add (2) A/C Motor units and (1) EV Charg"
@@ -13536,6 +13617,15 @@
     "job_description": "Installing 2 EV Chargers"
   },
   {
+    "bbl": "4129140009",
+    "filing_date": "2025-06-04",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P1",
+    "keyword": "EV CHARGING",
+    "job_description": "Install EV Charging Port"
+  },
+  {
     "bbl": "4004430014",
     "filing_date": "2025-04-17",
     "filing_status": "Complete",
@@ -13635,13 +13725,13 @@
     "job_description": "Install EV Charging Port"
   },
   {
-    "bbl": "4129140009",
-    "filing_date": "2025-06-04",
+    "bbl": "4096930060",
+    "filing_date": "2025-11-27",
     "filing_status": "Approved",
     "job_status": "Job in Process",
     "filing_number": "P1",
-    "keyword": "EV CHARGING",
-    "job_description": "Install EV Charging Port"
+    "keyword": "EV CHARGER",
+    "job_description": "Installing 36 EV chargers"
   },
   {
     "bbl": "4132050050",
@@ -13676,15 +13766,6 @@
     "filing_status": "Complete",
     "job_status": "Job is complete",
     "filing_number": "I1",
-    "keyword": "EV CHARGER",
-    "job_description": "Installing 36 EV chargers"
-  },
-  {
-    "bbl": "4096930060",
-    "filing_date": "2025-11-27",
-    "filing_status": "Approved",
-    "job_status": "Job in Process",
-    "filing_number": "P1",
     "keyword": "EV CHARGER",
     "job_description": "Installing 36 EV chargers"
   },
@@ -13752,15 +13833,6 @@
     "job_description": "General wiring and meter service for NEW 1 family with an ancillary dwelling unit, Install 1 EV Chargers, obtain new C/O"
   },
   {
-    "bbl": "4110680088",
-    "filing_date": "2025-06-16",
-    "filing_status": "Complete",
-    "job_status": "Job is complete",
-    "filing_number": "I1",
-    "keyword": "EV CHARGING",
-    "job_description": "Instll EV Charging Port"
-  },
-  {
     "bbl": "4072650033",
     "filing_date": "2025-06-10",
     "filing_status": "Complete",
@@ -13768,6 +13840,15 @@
     "filing_number": "I1",
     "keyword": "EV CHARGING",
     "job_description": "Install EV Charging Port"
+  },
+  {
+    "bbl": "4110680088",
+    "filing_date": "2025-06-16",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
+    "filing_number": "I1",
+    "keyword": "EV CHARGING",
+    "job_description": "Instll EV Charging Port"
   },
   {
     "bbl": "4079430200",
@@ -13789,19 +13870,19 @@
   },
   {
     "bbl": "4021070059",
-    "filing_date": "2025-07-30",
-    "filing_status": "Approved",
-    "job_status": "Job in Process",
-    "filing_number": "P1",
+    "filing_date": "2025-06-18",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
+    "filing_number": "I1",
     "keyword": "EV CHARGING",
     "job_description": "Install EV Charging Port to PLP Panel"
   },
   {
     "bbl": "4021070059",
-    "filing_date": "2025-06-18",
-    "filing_status": "Complete",
-    "job_status": "Job is complete",
-    "filing_number": "I1",
+    "filing_date": "2025-07-30",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P1",
     "keyword": "EV CHARGING",
     "job_description": "Install EV Charging Port to PLP Panel"
   },
@@ -14139,15 +14220,6 @@
     "job_description": "INSTALLATION OF NEW 1200AMP DISTRIBUTION PANEL/SUB PANELS AND EV CHARGING STATIONSADVISORY BOARD APPROVAL NUMBER QN03630A1"
   },
   {
-    "bbl": "4042820100",
-    "filing_date": "2026-04-02",
-    "filing_status": "Approved",
-    "job_status": "Job in Process",
-    "filing_number": "P2",
-    "keyword": "EV CHARGER",
-    "job_description": "TR-25247-00 EV CHARGER"
-  },
-  {
     "bbl": "4055510005",
     "filing_date": "2026-07-21",
     "filing_status": "Approved",
@@ -14292,6 +14364,15 @@
     "job_description": "Type II EVSE to serve 42 parking spaces 2 pole 50 amp breakers @ 208 volts each for NYC Department of Transportation vehicles"
   },
   {
+    "bbl": "4063920002",
+    "filing_date": "2025-12-20",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
+    "filing_number": "S1",
+    "keyword": "EV CHARGER",
+    "job_description": "Replace three main service panels.  Install circuit for EV charger."
+  },
+  {
     "bbl": "4042820100",
     "filing_date": "2025-11-05",
     "filing_status": "Complete",
@@ -14310,13 +14391,13 @@
     "job_description": "TR-25247-00 EV CHARGER"
   },
   {
-    "bbl": "4063920002",
-    "filing_date": "2025-12-20",
-    "filing_status": "Complete",
-    "job_status": "Job is complete",
-    "filing_number": "S1",
+    "bbl": "4042820100",
+    "filing_date": "2026-04-02",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P2",
     "keyword": "EV CHARGER",
-    "job_description": "Replace three main service panels.  Install circuit for EV charger."
+    "job_description": "TR-25247-00 EV CHARGER"
   },
   {
     "bbl": "4031040101",
@@ -14589,6 +14670,24 @@
     "job_description": "Electrical service upgrade new 200A end line box, new 200A disconnect, new 2meter bank, new 1st and 2nd floor panels, new service cables, new water and earth ground. Provide power for 4 heat pumps (split type). Provide power for EV charger. New 40 branch circuit for electric oven."
   },
   {
+    "bbl": "4070720020",
+    "filing_date": "2026-01-28",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "service work general wiring ,and 2 ev chargers"
+  },
+  {
+    "bbl": "4070720020",
+    "filing_date": "2026-12-27",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P1",
+    "keyword": "EV CHARGER",
+    "job_description": "service work general wiring ,and 2 ev chargers"
+  },
+  {
     "bbl": "4086540037",
     "filing_date": "2026-02-10",
     "filing_status": "Permit Issued",
@@ -14676,16 +14775,16 @@
     "job_status": "Job in Process",
     "filing_number": "I1",
     "keyword": "EV CHARGER",
-    "job_description": "Install only 22 level 2 EV chargersFeeders by others"
+    "job_description": "Install only 32 level 2 EV chargers off existing circuitry.                                                                                                                                                                                     Feeders by other."
   },
   {
-    "bbl": "4009090035",
-    "filing_date": "2026-06-17",
+    "bbl": "4018337501",
+    "filing_date": "2026-12-01",
     "filing_status": "Approved",
     "job_status": "Job in Process",
     "filing_number": "P1",
     "keyword": "EV CHARGER",
-    "job_description": "24 EV chargers"
+    "job_description": "Install only 32 level 2 EV chargers off existing circuitry.                                                                                                                                                                                     Feeders by other."
   },
   {
     "bbl": "4109710026",
@@ -14877,6 +14976,15 @@
     "job_description": "24 EV chargers"
   },
   {
+    "bbl": "4009090035",
+    "filing_date": "2026-06-17",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P1",
+    "keyword": "EV CHARGER",
+    "job_description": "24 EV chargers"
+  },
+  {
     "bbl": "4045730036",
     "filing_date": "2026-07-22",
     "filing_status": "Permit Issued",
@@ -14996,8 +15104,8 @@
   {
     "bbl": "4078700070",
     "filing_date": "2026-08-26",
-    "filing_status": "Permit Issued",
-    "job_status": "Job in Process",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
     "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "Solar Permit to install 102 solar panels and 3 string inverters. Multiple branches connecting to a load center with 9 40A EV chargers on the ground level exterior. Trenching to interior of adjacent school, with connection to to spare 400amp bucket in DBLV (2000amp 3p 208 switch gear)."
@@ -15059,8 +15167,8 @@
   {
     "bbl": "4039970009",
     "filing_date": "2026-09-25",
-    "filing_status": "Permit Issued",
-    "job_status": "Job in Process",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
     "filing_number": "I1",
     "keyword": "EV CHARGING",
     "job_description": "Install (4) new dual port level 2 EV charging station. Install (8) New 50 Amp 208/Volt 2 Pole circuit breakers in new EV panel and trench  to each level 2 charger. Install trench and circuit from new property line box to new milbank enclosure and (1) new 10 point meter."
@@ -15104,8 +15212,8 @@
   {
     "bbl": "4040190126",
     "filing_date": "2026-11-08",
-    "filing_status": "Permit Issued",
-    "job_status": "Job in Process",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
     "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "Residential 48A Level 2 EV charger installation on exterior of the house."
@@ -15113,8 +15221,8 @@
   {
     "bbl": "4083460068",
     "filing_date": "2026-11-09",
-    "filing_status": "Permit Issued",
-    "job_status": "Job in Process",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
     "filing_number": "I1",
     "keyword": "EV CHARGE",
     "job_description": "Replace meter equipment and install EV charge."
@@ -15122,11 +15230,20 @@
   {
     "bbl": "4028400045",
     "filing_date": "2026-11-10",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "Residential Level 2 48A EV charger installation."
+  },
+  {
+    "bbl": "4063170008",
+    "filing_date": "2026-12-30",
     "filing_status": "Permit Issued",
     "job_status": "Job in Process",
     "filing_number": "I1",
     "keyword": "EV CHARGER",
-    "job_description": "Residential Level 2 48A EV charger installation."
+    "job_description": "EV charger and 2 lights"
   },
   {
     "bbl": "4051460026",
@@ -15140,8 +15257,8 @@
   {
     "bbl": "4087160039",
     "filing_date": "2026-11-16",
-    "filing_status": "Permit Issued",
-    "job_status": "Job in Process",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
     "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "EV CHARGER INSTALLATION"
@@ -15163,6 +15280,24 @@
     "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "Electrical Service Upgrade single family residential. 200A service cables and end line box, 200A disconnect and 3-wire meter. New panel earth and water ground. In addition we will install two dedicated power lines for EV charger 60A and hot water tank 40A."
+  },
+  {
+    "bbl": "4092220019",
+    "filing_date": "2026-12-15",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGING",
+    "job_description": "Install new 200A main service and EV charging receptacle"
+  },
+  {
+    "bbl": "4156610026",
+    "filing_date": "2026-12-18",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "INSTALLIN 1 EV CHARGER"
   },
   {
     "bbl": "4159050042",
@@ -15372,6 +15507,15 @@
     "job_description": "Install tesla car charging station."
   },
   {
+    "bbl": "5004320023",
+    "filing_date": "2025-01-21",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "EV charger"
+  },
+  {
     "bbl": "5012000001",
     "filing_date": "2019-10-10",
     "filing_status": "Complete",
@@ -15424,15 +15568,6 @@
     "filing_number": "S1",
     "keyword": "EV CHARGER",
     "job_description": "New 200A Service including new meter pan and main breaker panel.  Installation of EV charger."
-  },
-  {
-    "bbl": "5004320023",
-    "filing_date": "2025-01-21",
-    "filing_status": "Permit Issued",
-    "job_status": "Job in Process",
-    "filing_number": "I1",
-    "keyword": "EV CHARGER",
-    "job_description": "EV charger"
   },
   {
     "bbl": "5009520191",
@@ -15577,15 +15712,6 @@
     "filing_number": "I1",
     "keyword": "EV CHARGING",
     "job_description": "Replace 4-Meter jaws,new 200 amp service and panel Ev charging station Level 2"
-  },
-  {
-    "bbl": "5037440057",
-    "filing_date": "2022-08-11",
-    "filing_status": "Complete",
-    "job_status": "Job is complete",
-    "filing_number": "I1",
-    "keyword": "EV CHARGER",
-    "job_description": "EV charger"
   },
   {
     "bbl": "5073550066",
@@ -16470,15 +16596,6 @@
     "job_description": "200 amp service upgrade with 240 volt level 2 11KW EV charger"
   },
   {
-    "bbl": "5054210002",
-    "filing_date": "2025-05-23",
-    "filing_status": "Complete",
-    "job_status": "Job is complete",
-    "filing_number": "I1",
-    "keyword": "EV CHARGER",
-    "job_description": "Installing 1 EV charger ONLY"
-  },
-  {
     "bbl": "5073090008",
     "filing_date": "2025-05-16",
     "filing_status": "Complete",
@@ -16513,6 +16630,15 @@
     "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "Installing EV chargers"
+  },
+  {
+    "bbl": "5054210002",
+    "filing_date": "2025-05-23",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "Installing 1 EV charger ONLY"
   },
   {
     "bbl": "5003780143",
@@ -17179,6 +17305,96 @@
     "filing_number": "I1",
     "keyword": "EV CHARGING",
     "job_description": "Install EV Charging Port"
+  },
+  {
+    "bbl": "5077560028",
+    "filing_date": "2026-12-07",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "ev charger on exterior at garage"
+  },
+  {
+    "bbl": "5003090119",
+    "filing_date": "2026-12-11",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "EV Charger 12kw"
+  },
+  {
+    "bbl": "5078810003",
+    "filing_date": "2026-12-17",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "Installation of EV charger."
+  },
+  {
+    "bbl": "5003700144",
+    "filing_date": "2026-12-22",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "12 KW EV Charger"
+  },
+  {
+    "bbl": "5080360034",
+    "filing_date": "2026-12-22",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "Line for EV charger outside"
+  },
+  {
+    "bbl": "5067240115",
+    "filing_date": "2026-12-15",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "12 KW EV Charger"
+  },
+  {
+    "bbl": "5014850118",
+    "filing_date": "2026-12-22",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "12 KW EV Charger"
+  },
+  {
+    "bbl": "5068920133",
+    "filing_date": "2026-12-22",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "12 KW EV Charger"
+  },
+  {
+    "bbl": "5023780005",
+    "filing_date": "2026-12-22",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "Level 2 EV Charger"
+  },
+  {
+    "bbl": "5043070012",
+    "filing_date": "2026-12-23",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "Residential Level 2 48-amp  EV charger installation on exterior of the house"
   },
   {
     "bbl": "5057330082",
@@ -18216,6 +18432,15 @@
     "job_description": "Install 4 EV Chargers"
   },
   {
+    "bbl": "2058343001",
+    "filing_date": "2025-07-08",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P1",
+    "keyword": "EV CHARGER",
+    "job_description": "Installing 14 EV chargers"
+  },
+  {
     "bbl": "2058120080",
     "filing_date": "2024-11-29",
     "filing_status": "Permit Issued",
@@ -18459,24 +18684,6 @@
     "job_description": "Installing 14 EV chargers"
   },
   {
-    "bbl": "2058343001",
-    "filing_date": "2025-07-08",
-    "filing_status": "Approved",
-    "job_status": "Job in Process",
-    "filing_number": "P1",
-    "keyword": "EV CHARGER",
-    "job_description": "Installing 14 EV chargers"
-  },
-  {
-    "bbl": "2027037501",
-    "filing_date": "2025-06-11",
-    "filing_status": "Approved",
-    "job_status": "Job in Process",
-    "filing_number": "P2",
-    "keyword": "EV CHARGING",
-    "job_description": "INSTALLING 10 LOAD MANAGED L2 EV CHARGING STATIONS IN INDOOR PARKING LOT"
-  },
-  {
     "bbl": "2038980034",
     "filing_date": "2025-03-24",
     "filing_status": "Permit Issued",
@@ -18500,6 +18707,15 @@
     "filing_status": "Approved",
     "job_status": "Job in Process",
     "filing_number": "P1",
+    "keyword": "EV CHARGING",
+    "job_description": "INSTALLING 10 LOAD MANAGED L2 EV CHARGING STATIONS IN INDOOR PARKING LOT"
+  },
+  {
+    "bbl": "2027037501",
+    "filing_date": "2025-06-11",
+    "filing_status": "Approved",
+    "job_status": "Job in Process",
+    "filing_number": "P2",
     "keyword": "EV CHARGING",
     "job_description": "INSTALLING 10 LOAD MANAGED L2 EV CHARGING STATIONS IN INDOOR PARKING LOT"
   },
@@ -18974,8 +19190,8 @@
   {
     "bbl": "2058261666",
     "filing_date": "2025-12-11",
-    "filing_status": "Permit Issued",
-    "job_status": "Job in Process",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
     "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "Service upgrade and Installation of new EV Charger"
@@ -19189,6 +19405,15 @@
   },
   {
     "bbl": "2058120094",
+    "filing_date": "2026-09-24",
+    "filing_status": "Complete",
+    "job_status": "Job is complete",
+    "filing_number": "I1",
+    "keyword": "EV CHARGER",
+    "job_description": "Residential Level 2 48-amp EV charger installation inside the garage."
+  },
+  {
+    "bbl": "2058120094",
     "filing_date": "2026-10-16",
     "filing_status": "Approved",
     "job_status": "Job in Process",
@@ -19197,13 +19422,13 @@
     "job_description": "Residential Level 2 48-amp EV charger installation inside the garage."
   },
   {
-    "bbl": "2058120094",
-    "filing_date": "2026-09-24",
-    "filing_status": "Complete",
-    "job_status": "Job is complete",
+    "bbl": "2058411944",
+    "filing_date": "2026-10-19",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
     "filing_number": "I1",
     "keyword": "EV CHARGER",
-    "job_description": "Residential Level 2 48-amp EV charger installation inside the garage."
+    "job_description": "New 200 Amp Panel & 8 EV Chargers"
   },
   {
     "bbl": "2057960127",
@@ -19231,15 +19456,6 @@
     "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "New 200 Amp Panel and 20 EV Chargers"
-  },
-  {
-    "bbl": "2058411944",
-    "filing_date": "2026-10-19",
-    "filing_status": "Permit Issued",
-    "job_status": "Job in Process",
-    "filing_number": "I1",
-    "keyword": "EV CHARGER",
-    "job_description": "New 200 Amp Panel & 8 EV Chargers"
   },
   {
     "bbl": "2025690032",
@@ -19276,6 +19492,24 @@
     "filing_number": "I1",
     "keyword": "EV CHARGER",
     "job_description": "Installation of 5 EV Chargers"
+  },
+  {
+    "bbl": "2040420350",
+    "filing_date": "2026-12-14",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "CHARGING STATION",
+    "job_description": "Installation of 8 Power sharing workplace charging stations in our employee parking lot"
+  },
+  {
+    "bbl": "2051240028",
+    "filing_date": "2026-12-21",
+    "filing_status": "Permit Issued",
+    "job_status": "Job in Process",
+    "filing_number": "I1",
+    "keyword": "EV STATION",
+    "job_description": "Provide power for outdoor EV Station wall mounted"
   },
   {
     "bbl": "2030690062",
